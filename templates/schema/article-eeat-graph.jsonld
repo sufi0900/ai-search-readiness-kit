@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Example Publication",
+      "url": "https://example.com/",
+      "sameAs": [
+        "https://github.com/example-org",
+        "https://www.linkedin.com/company/example-publication"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://example.com/authors/jane-doe/#person",
+      "name": "Jane Doe",
+      "jobTitle": "Principal Technical SEO Engineer",
+      "url": "https://example.com/authors/jane-doe",
+      "worksFor": {
+        "@id": "https://example.com/#organization"
+      },
+      "sameAs": [
+        "https://github.com/janedoe",
+        "https://www.linkedin.com/in/janedoe"
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://example.com/guides/ai-search-readiness/#article",
+      "headline": "Technical Guide to AI Search Readiness",
+      "description": "How to configure AI search crawlers, llms.txt, and linked JSON-LD entity graphs.",
+      "datePublished": "2026-01-15",
+      "dateModified": "2026-12-01",
+      "author": {
+        "@id": "https://example.com/authors/jane-doe/#person"
+      },
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://example.com/guides/ai-search-readiness"
+      }
+    }
+  ]
+}

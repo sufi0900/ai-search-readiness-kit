@@ -1,0 +1,14 @@
+# Publication Name
+
+> Independent technical publication covering [niche], original benchmarks, and practitioner playbooks.
+
+## Pillar Guides
+- [Foundational Guide 1](https://example.com/guides/guide-1): Complete technical walkthrough with reproducible code.
+- [Original Research Benchmark](https://example.com/research/benchmark-2026): First-party dataset, methodology, and key findings.
+
+## Editorial Standards
+- [Editorial Policy](https://example.com/editorial-policy): Fact-checking process, disclosure rules, and update cadence.
+- [Authors & Reviewers](https://example.com/authors): Verified practitioner bios and credentials.
+
+## Optional
+- [RSS Feed](https://example.com/rss.xml): Chronological index of all published articles.

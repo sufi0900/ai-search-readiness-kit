@@ -1,0 +1,19 @@
+# Your SaaS Product Name
+
+> One-to-two sentence factual summary of what your product does, who it serves, and its core technical differentiation.
+
+## Core Product
+- [Product Overview](https://example.com/): High-level architecture, supported workflows, and primary use cases.
+- [Pricing & Plans](https://example.com/pricing): Transparent tier breakdown, usage limits, and billing terms.
+- [Security & Compliance](https://example.com/security): Data handling, encryption, and privacy posture.
+
+## Free Tools & Resources
+- [Tool Name 1](https://example.com/tools/tool-1): Concise description of what this utility checks or generates.
+- [Tool Name 2](https://example.com/tools/tool-2): Concise description of what this utility checks or generates.
+
+## Documentation
+- [Quick Start Guide](https://example.com/docs/quickstart): Step-by-step setup and configuration.
+- [Changelog](https://example.com/changelog): Dated product releases and breaking changes.
+
+## Optional
+- [About & Founder](https://example.com/about): Company background, team credentials, and official contact channels.

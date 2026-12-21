@@ -1,0 +1,41 @@
+{
+  "name": "ai-search-readiness-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI and copy-paste templates to audit websites for AI search readiness (robots.txt AI crawlers, llms.txt, linked JSON-LD @graph, and HTML-first extractability).",
+  "type": "module",
+  "bin": {
+    "ai-search-readiness": "./bin/cli.mjs",
+    "aeo-audit": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "audit": "node ./bin/cli.mjs",
+    "benchmark": "node ./scripts/benchmark.mjs",
+    "test": "node --test ./test/audit.test.mjs"
+  },
+  "keywords": [
+    "ai-seo",
+    "geo",
+    "aeo",
+    "generative-engine-optimization",
+    "answer-engine-optimization",
+    "llms-txt",
+    "robots-txt",
+    "json-ld",
+    "schema-org",
+    "technical-seo",
+    "cli"
+  ],
+  "author": "Sufian Mustafa <https://github.com/sufi0900>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sufi0900/ai-search-readiness-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sufi0900/ai-search-readiness-kit/issues"
+  },
+  "homepage": "https://github.com/sufi0900/ai-search-readiness-kit#readme"
+}

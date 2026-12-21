@@ -1,0 +1,15 @@
+# Project / API Documentation
+
+> Technical reference for YourAPI (v2) — REST and SDK endpoints for developers integrating [core capability].
+
+## Getting Started
+- [Installation & Auth](https://docs.example.com/getting-started): API keys, rate limits, and first request.
+- [SDK Reference](https://docs.example.com/sdks): Official TypeScript, Python, and Go client libraries.
+
+## Core Endpoints
+- [POST /v2/audit](https://docs.example.com/api/audit): Request schema, response payload, and error codes.
+- [Webhooks](https://docs.example.com/api/webhooks): Event payloads, signature verification, and retry policy.
+
+## Optional
+- [Status Page](https://status.example.com/): Live uptime and incident history.
+- [GitHub Repository](https://github.com/your-org/your-repo): Open-source examples and issue tracker.

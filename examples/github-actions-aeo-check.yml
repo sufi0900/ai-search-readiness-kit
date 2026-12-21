@@ -1,0 +1,13 @@
+name: AI Search Readiness Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  aeo-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run AI Search Readiness Audit
+        run: npx --yes github:sufi0900/ai-search-readiness-kit https://your-production-domain.com --min-score 80

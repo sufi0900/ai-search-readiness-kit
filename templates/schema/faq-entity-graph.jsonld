@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Example SaaS",
+      "url": "https://example.com/",
+      "sameAs": [
+        "https://github.com/example-org",
+        "https://www.linkedin.com/company/example-saas"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/faq/#faqpage",
+      "url": "https://example.com/faq",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does blocking GPTBot remove a site from ChatGPT Search?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. OpenAI separates training crawlers (GPTBot) from live search retrieval crawlers (OAI-SearchBot). You can disallow GPTBot while allowing OAI-SearchBot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why use a linked JSON-LD @graph instead of separate script blocks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A unified @graph with @id references explicitly connects Organization, WebSite, Person, and page entities so search engines and LLMs can resolve brand authority without ambiguity."
+          }
+        }
+      ]
+    }
+  ]
+}
