@@ -3,6 +3,14 @@
   "version": "1.0.0",
   "description": "Zero-dependency Node.js CLI and copy-paste templates to audit websites for AI search readiness (robots.txt AI crawlers, llms.txt, linked JSON-LD @graph, and HTML-first extractability).",
   "type": "module",
+  "files": [
+    "bin/",
+    "src/",
+    "scripts/",
+    "templates/",
+    "README.md",
+    "LICENSE"
+  ],
   "bin": {
     "ai-search-readiness": "./bin/cli.mjs",
     "aeo-audit": "./bin/cli.mjs"
