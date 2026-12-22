@@ -1,4 +1,4 @@
-# 300 Everyday, Established & Newly Launched Websites (13 Categories, Audited with Fixed <noscript> CLI)
+# 350 Live-Audited Websites (15 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -325,3 +325,57 @@ https://whimsical.com/
 https://tana.inc/
 https://linear.app/
 https://plane.so/
+
+# === Fintech, Crypto & Data Analytics Web Apps ===
+https://app.aave.com/
+https://app.uniswap.org/
+https://app.hyperliquid.xyz/
+https://app.compound.finance/
+https://dune.com/
+https://www.blockscout.com/
+https://curve.fi/
+https://pancakeswap.finance/
+https://jup.ag/
+https://lido.fi/
+https://finviz.com/
+https://www.koyfin.com/
+https://stockanalysis.com/
+https://www.portfoliovisualizer.com/
+https://www.monarchmoney.com/
+https://www.ynab.com/
+https://wise.com/
+https://mercury.com/
+https://ramp.com/
+https://www.brex.com/
+https://www.metabase.com/
+https://www.lightdash.com/
+https://posthog.com/
+https://mixpanel.com/
+https://amplitude.com/
+
+# === Design, Media, Audio & Creative Web Editors ===
+https://audiomass.co/
+https://icones.js.org/
+https://kleki.com/
+https://jspaint.app/
+https://boxy-svg.com/
+https://www.wickeditor.com/
+https://brush.ninja/
+https://www.svgator.com/
+https://rive.app/
+https://lottiefiles.com/
+https://www.exodeui.com/
+https://www.svggenie.com/
+https://www.piskelapp.com/
+https://sketch.io/sketchpad/
+https://penpot.app/
+https://spline.design/
+https://www.framer.com/
+https://webflow.com/
+https://www.descript.com/
+https://www.kapwing.com/
+https://www.veed.io/
+https://www.bandlab.com/
+https://ezgif.com/
+https://www.colorhexa.com/
+https://www.fontshare.com/
