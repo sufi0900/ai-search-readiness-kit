@@ -1,15 +1,15 @@
-# Master CSR vs. SSR Website Benchmark (400 Live Websites)
+# Master CSR vs. SSR Website Benchmark (450 Live Websites)
 
-**Last Updated:** 2026-12-22 | **Verified Live:** 400/400 HTTP 200 | **Categories:** 17
+**Last Updated:** 2026-12-22 | **Verified Live:** 450/450 HTTP 200 | **Categories:** 19
 
 ## Overall Breakdown
 
-- **Clean HTML-First (`25/25`):** 152 / 400 (38.0%)
-- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 176 / 400 (44.0%)
-- **Minimalist HTML (intentional low-word static HTML):** 12 / 400 (3.0%)
-- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 60 / 400 (15.0%)
+- **Clean HTML-First (`25/25`):** 169 / 450 (37.6%)
+- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 204 / 450 (45.3%)
+- **Minimalist HTML (intentional low-word static HTML):** 12 / 450 (2.7%)
+- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 65 / 450 (14.4%)
 
-## Category Breakdown (17 Categories)
+## Category Breakdown (19 Categories)
 
 | Category | Sites | Avg Extractability | Clean (25/25) | Empty CSR Shell | Avg Raw Words |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -30,17 +30,15 @@
 | Design, Media, Audio & Creative Web Editors | 25 | 16.5/25 | 10 (40%) | 8 (32%) | 1,162 |
 | EdTech, Learning Platforms & Interactive Sandboxes | 25 | 14.8/25 | 4 (16%) | 5 (20%) | 681 |
 | Productivity, Maps, Weather & Everyday Consumer Web Apps | 25 | 17.2/25 | 4 (16%) | 4 (16%) | 1,051 |
+| Gaming, Chess, Entertainment & Community Web Apps | 25 | 15.0/25 | 2 (8%) | 5 (20%) | 783 |
+| AI Agent Startups, DevOps, Security & Cloud Platforms | 25 | 23.0/25 | 15 (60%) | 0 (0%) | 1,445 |
 
-## Spotlight: Notable & Authority CSR Websites (60 Total CSR Shells)
+## Spotlight: Notable & Authority CSR Websites (65 Total CSR Shells)
 
-### Hourly Run #2 Additions (9 New CSR Shells — 2026-12-22)
+### Hourly Run #3 Additions (5 New CSR Shells — 2026-12-22)
 
-- https://www.duolingo.com/ (EdTech, Learning Platforms & Interactive Sandboxes) — `3/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://www.khanacademy.org/ (EdTech, Learning Platforms & Interactive Sandboxes) — `5/25` extractability, **2 raw words**, `0 H1`
-- https://www.desmos.com/calculator (EdTech, Learning Platforms & Interactive Sandboxes) — `7/25` extractability, **4 raw words**, `0 H1`
-- https://www.keybr.com/ (EdTech, Learning Platforms & Interactive Sandboxes) — `2/25` extractability, **1 raw word**, `0 H1`
-- https://cubemate.ai/ (EdTech, Learning Platforms & Interactive Sandboxes) — `7/25` extractability, **5 raw words**, `0 H1`, empty JS shell: `true`
-- https://www.windy.com/ (Productivity, Maps, Weather & Everyday Consumer Web Apps) — `7/25` extractability, **10 raw words**, `0 H1`
-- https://radio.garden/ (Productivity, Maps, Weather & Everyday Consumer Web Apps) — `7/25` extractability, **9 raw words**, `0 H1`, empty JS shell: `true`
-- https://globe.adsbexchange.com/ (Productivity, Maps, Weather & Everyday Consumer Web Apps) — `4/25` extractability, **17 raw words**, `0 H1`, empty JS shell: `true`
-- https://www.lettucemeet.com/ (Productivity, Maps, Weather & Everyday Consumer Web Apps) — `4/25` extractability, **4 raw words**, `0 H1`
+- https://shellshock.io/ (Gaming, Chess, Entertainment & Community Web Apps) — `4/25` extractability, **6 raw words**, `0 H1`, empty JS shell: `false`
+- https://contexto.me/ (Gaming, Chess, Entertainment & Community Web Apps) — `5/25` extractability, **26 raw words**, `0 H1`, empty JS shell: `true`
+- https://globle-game.com/ (Gaming, Chess, Entertainment & Community Web Apps) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
+- https://humanbenchmark.com/ (Gaming, Chess, Entertainment & Community Web Apps) — `2/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `true`
+- https://www.protondb.com/ (Gaming, Chess, Entertainment & Community Web Apps) — `0/25` extractability, **0 raw words**, `0 H1`, empty JS shell: `true`
