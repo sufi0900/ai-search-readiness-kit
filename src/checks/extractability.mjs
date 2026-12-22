@@ -1,10 +1,19 @@
 import { TOOL_LINKS } from '../links.mjs';
 
+const JS_WARNING_PATTERN =
+  /enable\s+javascript|javascript\s+(is\s+)?required|requires\s+javascript|turn\s+on\s+javascript/i;
+
 function stripNonContentHtml(html) {
   return html
     .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, ' ')
     .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, ' ')
-    .replace(/<noscript\b[^>]*>[\s\S]*?<\/noscript>/gi, ' ')
+    .replace(/<noscript\b[^>]*>([\s\S]*?)<\/noscript>/gi, (_match, inner) => {
+      const plain = inner.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+      const wordCount = plain ? plain.split(/\s+/).length : 0;
+      // Strip short "Please enable JavaScript" notices, but KEEP full SSR fallback HTML inside <noscript>
+      if (wordCount < 25 && JS_WARNING_PATTERN.test(plain)) return ' ';
+      return ` ${inner} `;
+    })
     .replace(/<svg\b[^>]*>[\s\S]*?<\/svg>/gi, ' ')
     .replace(/<!--[\s\S]*?-->/g, ' ')
     .replace(/<[^>]+>/g, ' ')
@@ -33,8 +42,12 @@ export function checkExtractability(html) {
   const words = visibleText ? visibleText.split(/\s+/).filter((w) => w.length > 1) : [];
   const wordCount = words.length;
 
+  // 1. Server-rendered text volume (8 pts)
   const jsShellPattern = /<div\b[^>]*id=["'](root|app|__next)["'][^>]*>\s*<\/div>/i;
-  const looksLikeEmptyJsShell = jsShellPattern.test(html) && wordCount < 100;
+  const hasJsRequiredNotice = /<noscript\b[^>]*>[\s\S]{0,250}?(?:enable\s+javascript|javascript\s+(?:is\s+)?required)[\s\S]{0,250}?<\/noscript>/i.test(
+    html
+  );
+  const looksLikeEmptyJsShell = (jsShellPattern.test(html) || hasJsRequiredNotice) && wordCount < 100;
 
   if (wordCount >= 250 && !looksLikeEmptyJsShell) {
     score += 8;
@@ -51,12 +64,13 @@ export function checkExtractability(html) {
       severity: 'error',
       message: looksLikeEmptyJsShell
         ? `Empty client-side JS shell detected (${wordCount} words in raw HTML). Most AI search fetchers do not execute JavaScript—enable SSR or static pre-rendering.`
-        : `Very thin server HTML (${wordCount} words). AI crawlers reading raw HTML will struggle to extract citable facts.`,
+        : `Very thin server HTML (${wordCount} words). If this is a minimalist page, that may be intentional; otherwise ensure core copy renders server-side.`,
       template: 'templates/llms/saas-product.llms.txt',
       toolUrl: TOOL_LINKS.aiCitationReadinessChecker,
     });
   }
 
+  // 2. Heading hierarchy: exactly 1 H1 + at least 2 H2s (6 pts)
   const h1Count = (html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/gi) || []).length;
   const h2Count = (html.match(/<h2\b[^>]*>[\s\S]*?<\/h2>/gi) || []).length;
 
@@ -79,6 +93,7 @@ export function checkExtractability(html) {
     });
   }
 
+  // 3. Semantic HTML5 landmarks (<main> or <article>) (4 pts)
   const hasMainOrArticle = /<(main|article)\b/i.test(html);
   if (hasMainOrArticle) {
     score += 4;
@@ -91,6 +106,7 @@ export function checkExtractability(html) {
     });
   }
 
+  // 4. Title + meta description + canonical (7 pts)
   const titleMatch = html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i);
   const title = titleMatch ? titleMatch[1].replace(/\s+/g, ' ').trim() : '';
   const metaDesc = getMetaContent(html, 'name', 'description');
