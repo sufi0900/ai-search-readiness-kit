@@ -1,4 +1,4 @@
-# 350 Live-Audited Websites (15 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 400 Live-Audited Websites (17 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -379,3 +379,57 @@ https://www.bandlab.com/
 https://ezgif.com/
 https://www.colorhexa.com/
 https://www.fontshare.com/
+
+# === EdTech, Learning Platforms & Interactive Sandboxes ===
+https://monkeytype.com/
+https://www.keybr.com/
+https://www.desmos.com/calculator
+https://www.geogebra.org/calculator
+https://learngitbranching.js.org/
+https://flexboxfroggy.com/
+https://cssgridgarden.com/
+https://visualgo.net/en
+https://www.remnote.com/
+https://www.typingclub.com/
+https://10fastfingers.com/
+https://www.freecodecamp.org/
+https://www.theodinproject.com/
+https://exercism.org/
+https://scrimba.com/
+https://www.boot.dev/
+https://cubemate.ai/
+https://roadmap.sh/
+https://sqlbolt.com/
+https://pythontutor.com/
+https://www.overleaf.com/
+https://brilliant.org/
+https://www.duolingo.com/
+https://www.khanacademy.org/
+https://www.codecademy.com/
+
+# === Productivity, Maps, Weather & Everyday Consumer Web Apps ===
+https://www.windy.com/
+https://radio.garden/
+https://earth.nullschool.net/
+https://pomofocus.io/
+https://flowx.app/
+https://flowx.io/
+https://www.openstreetmap.org/
+https://www.komoot.com/
+https://www.strava.com/
+https://www.numbeo.com/
+https://todoist.com/
+https://ticktick.com/
+https://clickup.com/
+https://coda.io/
+https://basecamp.com/
+https://calendly.com/
+https://doodle.com/
+https://www.when2meet.com/
+https://www.lettucemeet.com/
+https://mynoise.net/
+https://rainymood.com/
+https://globe.adsbexchange.com/
+https://www.alltrails.com/
+https://asana.com/
+https://monday.com/
