@@ -1,4 +1,4 @@
-# 400 Live-Audited Websites (17 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 450 Live-Audited Websites (19 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -433,3 +433,57 @@ https://globe.adsbexchange.com/
 https://www.alltrails.com/
 https://asana.com/
 https://monday.com/
+
+# === Gaming, Chess, Entertainment & Community Web Apps ===
+https://tetr.io/
+https://skribbl.io/
+https://codenames.game/
+https://krunker.io/
+https://shellshock.io/
+https://contexto.me/
+https://globle-game.com/
+https://worldle.teuteuf.fr/
+https://framed.wtf/
+https://humanbenchmark.com/
+https://www.geoguessr.com/
+https://www.chess.com/
+https://boardgamearena.com/
+https://poki.com/
+https://www.crazygames.com/
+https://itch.io/
+https://anilist.co/
+https://www.backloggd.com/
+https://bandcamp.com/
+https://www.last.fm/
+https://howlongtobeat.com/
+https://www.protondb.com/
+https://myanimelist.net/
+https://rawg.io/
+https://www.op.gg/
+
+# === AI Agent Startups, DevOps, Security & Cloud Platforms ===
+https://langfuse.com/
+https://arize.com/
+https://www.braintrust.dev/
+https://www.comet.com/
+https://www.confident-ai.com/
+https://www.agentops.ai/
+https://www.langchain.com/
+https://www.llamaindex.ai/
+https://www.crewai.com/
+https://huggingface.co/
+https://replicate.com/
+https://modal.com/
+https://www.together.ai/
+https://groq.com/
+https://fireworks.ai/
+https://openrouter.ai/
+https://www.helicone.ai/
+https://n8n.io/
+https://www.make.com/
+https://zapier.com/
+https://pipedream.com/
+https://www.windmill.dev/
+https://temporal.io/
+https://trigger.dev/
+https://www.inngest.com/
