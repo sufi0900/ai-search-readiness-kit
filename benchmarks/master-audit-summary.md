@@ -1,15 +1,15 @@
-# Master CSR vs. SSR Website Benchmark (550 Live Websites)
+# Master CSR vs. SSR Website Benchmark (600 Live Websites)
 
-**Last Updated:** 2026-12-23 | **Verified Live:** 550/550 HTTP 200 | **Categories:** 23
+**Last Updated:** 2026-12-23 | **Verified Live:** 600/600 HTTP 200 | **Categories:** 25
 
 ## Overall Breakdown
 
-- **Clean HTML-First (`25/25`):** 193 / 550 (35.1%)
-- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 255 / 550 (46.4%)
-- **Minimalist HTML (intentional low-word static HTML):** 17 / 550 (3.1%)
-- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 85 / 550 (15.5%)
+- **Clean HTML-First (`25/25`):** 210 / 600 (35.0%)
+- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 276 / 600 (46.0%)
+- **Minimalist HTML (intentional low-word static HTML):** 18 / 600 (3.0%)
+- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 96 / 600 (16.0%)
 
-## Category Breakdown (23 Categories)
+## Category Breakdown (25 Categories)
 
 | Category | Sites | Avg Extractability | Clean (25/25) | Empty CSR Shell | Avg Raw Words |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -36,19 +36,21 @@
 | Social, Streaming, Messaging & Code Sandboxes | 25 | 11.8/25 | 2 (8%) | 9 (36%) | 430 |
 | Recruiting, HR & Remote Job Marketplaces | 25 | 22.8/25 | 13 (52%) | 0 (0%) | 1,311 |
 | Music, 3D/CAD, Electronics & Maker Web Apps | 25 | 12.0/25 | 5 (20%) | 11 (44%) | 387 |
+| B2B CRM, Support & Email Marketing SaaS | 25 | 23.1/25 | 13 (52%) | 0 (0%) | 2,095 |
+| Data Viz, GIS Mapping & Language Playgrounds | 25 | 11.1/25 | 4 (16%) | 11 (44%) | 535 |
 
-## Spotlight: Notable & Authority CSR Websites (85 Total CSR Shells)
+## Spotlight: Notable & Authority CSR Websites (96 Total CSR Shells)
 
-### Hourly Run #5 Additions (11 New CSR Shells — 2026-12-23)
+### Hourly Run #6 Additions (11 New CSR Shells — 2026-12-23)
 
-- https://www.tinkercad.com/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
-- https://strudel.cc/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `4/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `false`
-- https://editor.p5js.org/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `4/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `true`
-- https://app.sketchup.com/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `2/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `false`
-- https://cad.onshape.com/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
-- https://learningsynths.ableton.com/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `4/25` extractability, **21 raw words**, `0 H1`, empty JS shell: `true`
-- https://playground.babylonjs.com/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `4/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `false`
-- https://threejs.org/editor/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `2/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `false`
-- https://www.falstad.com/circuit/circuitjs.html (Music, 3D/CAD, Electronics & Maker Web Apps) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
-- https://stephaneginier.com/sculptgl/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `4/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `false`
-- https://www.sampulator.com/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `0/25` extractability, **5 raw words**, `0 H1`, empty JS shell: `false`
+- https://kepler.gl/demo (Data Viz, GIS Mapping & Language Playgrounds) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
+- https://geojson.io/ (Data Viz, GIS Mapping & Language Playgrounds) — `0/25` extractability, **0 raw words**, `0 H1`, empty JS shell: `true`
+- https://app.rawgraphs.io/ (Data Viz, GIS Mapping & Language Playgrounds) — `4/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `true`
+- https://vega.github.io/editor/ (Data Viz, GIS Mapping & Language Playgrounds) — `2/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `true`
+- https://npmgraph.js.org/ (Data Viz, GIS Mapping & Language Playgrounds) — `2/25` extractability, **9 raw words**, `0 H1`, empty JS shell: `false`
+- https://play.rust-lang.org/ (Data Viz, GIS Mapping & Language Playgrounds) — `8/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `false`
+- https://dartpad.dev/ (Data Viz, GIS Mapping & Language Playgrounds) — `2/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `true`
+- https://play.kotlinlang.org/ (Data Viz, GIS Mapping & Language Playgrounds) — `4/25` extractability, **8 raw words**, `0 H1`, empty JS shell: `false`
+- https://app.eraser.io/ (Data Viz, GIS Mapping & Language Playgrounds) — `0/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `false`
+- https://plnkr.co/edit/ (Data Viz, GIS Mapping & Language Playgrounds) — `0/25` extractability, **9 raw words**, `0 H1`, empty JS shell: `false`
+- https://pkg-size.dev/ (Data Viz, GIS Mapping & Language Playgrounds) — `2/25` extractability, **8 raw words**, `0 H1`, empty JS shell: `true`
