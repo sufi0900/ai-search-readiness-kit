@@ -1,4 +1,4 @@
-# 1100 Live-Audited Websites (45 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 1150 Live-Audited Websites (47 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -1189,3 +1189,57 @@ https://prezi.com/
 https://scratch.mit.edu/
 https://studio.code.org/
 https://polotno.com/
+
+# === Logistics, Freight, Supply Chain & Fleet Management SaaS ===
+https://www.project44.com/
+https://www.fourkites.com/
+https://gomotive.com/
+https://goshippo.com/
+https://www.descartes.com/
+https://www.gocomet.com/
+https://www.shippeo.com/
+https://shiphero.com/
+https://www.sendcloud.com/
+https://www.tive.com/
+https://www.e2open.com/
+https://over-haul.com/
+https://www.fareye.com/
+https://www.magaya.com/
+https://www.freightview.com/
+https://www.transporeon.com/
+https://onfleet.com/
+https://www.bringg.com/
+https://www.route4me.com/
+https://www.dispatchtrack.com/
+https://optimoroute.com/
+https://www.track-pod.com/
+https://www.stord.com/
+https://www.turvo.com/
+https://www.roambee.com/
+
+# === Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps ===
+https://www.udio.com/
+https://www.bandlab.com/studio
+https://app.moises.ai/
+https://earsketch.gatech.edu/earsketch2/
+https://soundation.com/studio
+https://www.rave.dj/
+https://boomy.com/
+https://creators.aiva.ai/
+https://www.chordchord.com/
+https://gridsound.com/
+https://suno.com/
+https://www.soundslice.com/
+https://www.nts.live/
+https://www.mixcloud.com/
+https://www.mubert.com/
+https://www.beatoven.ai/
+https://you.dj/
+https://drumbit.app/
+https://www.incredibox.com/
+https://tunepad.com/
+https://www.patatap.com/
+https://typatone.com/
+https://ultraabox.github.io/
+https://signalmidi.app/
+https://wavacity.com/
