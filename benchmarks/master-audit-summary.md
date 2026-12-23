@@ -1,15 +1,15 @@
-# Master CSR vs. SSR Website Benchmark (850 Live Websites)
+# Master CSR vs. SSR Website Benchmark (900 Live Websites)
 
-**Last Updated:** 2026-12-23 | **Verified Live:** 850/850 HTTP 200 | **Categories:** 35
+**Last Updated:** 2026-12-23 | **Verified Live:** 900/900 HTTP 200 | **Categories:** 37
 
 ## Overall Breakdown
 
-- **Clean HTML-First (`25/25`):** 302 / 850 (35.5%)
-- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 377 / 850 (44.4%)
-- **Minimalist HTML (intentional low-word static HTML):** 24 / 850 (2.8%)
-- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 147 / 850 (17.3%)
+- **Clean HTML-First (`25/25`):** 325 / 900 (36.1%)
+- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 397 / 900 (44.1%)
+- **Minimalist HTML (intentional low-word static HTML):** 25 / 900 (2.8%)
+- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 153 / 900 (17.0%)
 
-## Category Breakdown (35 Categories)
+## Category Breakdown (37 Categories)
 
 | Category | Sites | Avg Extractability | Clean (25/25) | Empty CSR Shell | Avg Raw Words |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -48,21 +48,16 @@
 | CSS/SVG Generators, Password Vaults & Browser Dev Tools | 25 | 10.4/25 | 2 (8%) | 9 (36%) | 479 |
 | Hospitality, Restaurant Tech, Food & Fitness Platforms | 25 | 21.3/25 | 11 (44%) | 1 (4%) | 1,253 |
 | Observability, Incident Response & Cloud Dev Dashboards | 25 | 11.8/25 | 8 (32%) | 12 (48%) | 746 |
+| Automotive, Mobility, ClimateTech & Clean Energy Portals | 25 | 24.5/25 | 21 (84%) | 0 (0%) | 1,845 |
+| Browser Media Players, Reading/Archive & Indie Web Apps | 25 | 14.6/25 | 2 (8%) | 6 (24%) | 1,275 |
 
-## Spotlight: Notable & Authority CSR Websites (147 Total CSR Shells)
+## Spotlight: Notable & Authority CSR Websites (153 Total CSR Shells)
 
-### Hourly Run #11 Additions (13 New CSR Shells — 2026-12-23)
+### Hourly Run #12 Additions (6 New CSR Shells — 2026-12-23)
 
-- https://resy.com/ (Hospitality, Restaurant Tech, Food & Fitness Platforms) — `9/25` extractability, **8 raw words**, `0 H1`, empty JS shell: `false`
-- https://app.datadoghq.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `2/25` extractability, **20 raw words**, `0 H1`, empty JS shell: `false`
-- https://app.launchdarkly.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `false`
-- https://app.logrocket.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://app.segment.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://app.circleci.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://app.checklyhq.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **16 raw words**, `0 H1`, empty JS shell: `true`
-- https://app.flagsmith.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://app.split.io/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
-- https://app.shortcut.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
-- https://app.pagerduty.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `4/25` extractability, **23 raw words**, `0 H1`, empty JS shell: `false`
-- https://app.amplitude.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://app.sentry.io/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **16 raw words**, `0 H1`, empty JS shell: `false`
+- https://mangadex.org/ (Browser Media Players, Reading/Archive & Indie Web Apps) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
+- https://poolsuite.net/ (Browser Media Players, Reading/Archive & Indie Web Apps) — `4/25` extractability, **16 raw words**, `0 H1`, empty JS shell: `true`
+- https://play.pocketcasts.com/ (Browser Media Players, Reading/Archive & Indie Web Apps) — `4/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `true`
+- https://lofi.cafe/ (Browser Media Players, Reading/Archive & Indie Web Apps) — `4/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `true`
+- https://imissmycafe.com/ (Browser Media Players, Reading/Archive & Indie Web Apps) — `2/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `true`
+- https://www.window-swap.com/ (Browser Media Players, Reading/Archive & Indie Web Apps) — `4/25` extractability, **7 raw words**, `0 H1`, empty JS shell: `false`
