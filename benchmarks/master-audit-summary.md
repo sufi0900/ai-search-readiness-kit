@@ -1,15 +1,15 @@
-# Master CSR vs. SSR Website Benchmark (1000 Live Websites)
+# Master CSR vs. SSR Website Benchmark (1050 Live Websites)
 
-**Last Updated:** 2026-12-23 | **Verified Live:** 1000/1000 HTTP 200 | **Categories:** 41
+**Last Updated:** 2026-12-23 | **Verified Live:** 1050/1050 HTTP 200 | **Categories:** 43
 
 ## Overall Breakdown
 
-- **Clean HTML-First (`25/25`):** 358 / 1000 (35.8%)
-- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 446 / 1000 (44.6%)
-- **Minimalist HTML (intentional low-word static HTML):** 29 / 1000 (2.9%)
-- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 167 / 1000 (16.7%)
+- **Clean HTML-First (`25/25`):** 380 / 1050 (36.2%)
+- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 469 / 1050 (44.7%)
+- **Minimalist HTML (intentional low-word static HTML):** 29 / 1050 (2.8%)
+- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 172 / 1050 (16.4%)
 
-## Category Breakdown (41 Categories)
+## Category Breakdown (43 Categories)
 
 | Category | Sites | Avg Extractability | Clean (25/25) | Empty CSR Shell | Avg Raw Words |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -54,15 +54,15 @@
 | Live Flight/Marine/Weather Radars & Interactive Map Web Apps | 25 | 11.7/25 | 1 (4%) | 7 (28%) | 388 |
 | Construction, PropTech, InsurTech & Compliance SaaS | 25 | 23.1/25 | 14 (56%) | 0 (0%) | 1,719 |
 | DeFi Portfolio Trackers, Web3 Dashboards & Interactive Crypto Apps | 25 | 14.4/25 | 4 (16%) | 7 (28%) | 472 |
+| Event Management, Ticketing, Nonprofit & Fundraising SaaS | 25 | 22.2/25 | 13 (52%) | 0 (0%) | 1,482 |
+| Browser Spreadsheets, Data Notebooks, API & Diagramming Web Apps | 25 | 17.8/25 | 9 (36%) | 5 (20%) | 1,089 |
 
-## Spotlight: Notable & Authority CSR Websites (167 Total CSR Shells)
+## Spotlight: Notable & Authority CSR Websites (172 Total CSR Shells)
 
-### Hourly Run #14 Additions (7 New CSR Shells — 2026-12-23)
+### Hourly Run #15 Additions (5 New CSR Shells — 2026-12-23)
 
-- https://debank.com/ (DeFi Portfolio Trackers, Web3 Dashboards & Interactive Crypto Apps) — `2/25` extractability, **9 raw words**, `0 H1`, empty JS shell: `true`
-- https://app.safe.global/ (DeFi Portfolio Trackers, Web3 Dashboards & Interactive Crypto Apps) — `4/25` extractability, **5 raw words**, `0 H1`, empty JS shell: `false`
-- https://app.spark.fi/ (DeFi Portfolio Trackers, Web3 Dashboards & Interactive Crypto Apps) — `4/25` extractability, **5 raw words**, `0 H1`, empty JS shell: `true`
-- https://app.paraswap.io/ (DeFi Portfolio Trackers, Web3 Dashboards & Interactive Crypto Apps) — `7/25` extractability, **86 raw words**, `0 H1`, empty JS shell: `true`
-- https://app.defisaver.com/ (DeFi Portfolio Trackers, Web3 Dashboards & Interactive Crypto Apps) — `4/25` extractability, **6 raw words**, `0 H1`, empty JS shell: `true`
-- https://www.dextools.io/ (DeFi Portfolio Trackers, Web3 Dashboards & Interactive Crypto Apps) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
-- https://mempool.space/ (DeFi Portfolio Trackers, Web3 Dashboards & Interactive Crypto Apps) — `7/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `false`
+- https://app.quadratichq.com/ (Browser Spreadsheets, Data Notebooks, API & Diagramming Web Apps) — `0/25` extractability, **5 raw words**, `0 H1`, empty JS shell: `true`
+- https://app.smartsheet.com/ (Browser Spreadsheets, Data Notebooks, API & Diagramming Web Apps) — `4/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `true`
+- https://httpie.io/app (Browser Spreadsheets, Data Notebooks, API & Diagramming Web Apps) — `4/25` extractability, **7 raw words**, `0 H1`, empty JS shell: `false`
+- https://marimo.app/ (Browser Spreadsheets, Data Notebooks, API & Diagramming Web Apps) — `4/25` extractability, **23 raw words**, `0 H1`, empty JS shell: `false`
+- https://www.wolframcloud.com/ (Browser Spreadsheets, Data Notebooks, API & Diagramming Web Apps) — `2/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `false`
