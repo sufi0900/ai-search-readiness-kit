@@ -1,15 +1,15 @@
-# Master CSR vs. SSR Website Benchmark (1200 Live Websites)
+# Master CSR vs. SSR Website Benchmark (1250 Live Websites)
 
-**Last Updated:** 2026-12-23 | **Verified Live:** 1200/1200 HTTP 200 | **Categories:** 49
+**Last Updated:** 2026-12-23 | **Verified Live:** 1250/1250 HTTP 200 | **Categories:** 51
 
 ## Overall Breakdown
 
-- **Clean HTML-First (`25/25`):** 448 / 1200 (37.3%)
-- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 527 / 1200 (43.9%)
-- **Minimalist HTML (intentional low-word static HTML):** 30 / 1200 (2.5%)
-- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 195 / 1200 (16.3%)
+- **Clean HTML-First (`25/25`):** 464 / 1250 (37.1%)
+- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 548 / 1250 (43.8%)
+- **Minimalist HTML (intentional low-word static HTML):** 33 / 1250 (2.6%)
+- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 205 / 1250 (16.4%)
 
-## Category Breakdown (49 Categories)
+## Category Breakdown (51 Categories)
 
 | Category | Sites | Avg Extractability | Clean (25/25) | Empty CSR Shell | Avg Raw Words |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -62,12 +62,18 @@
 | Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps | 25 | 12.1/25 | 5 (20%) | 10 (40%) | 362 |
 | Localization, Translation Management & Global Payroll SaaS | 25 | 22.8/25 | 15 (60%) | 1 (4%) | 1,726 |
 | Browser Project Boards, Retrospectives, Research & Design-System Web Apps | 25 | 18.4/25 | 12 (48%) | 5 (20%) | 957 |
+| Customer Success, Product Onboarding & Feature-Flag SaaS | 25 | 23.2/25 | 13 (52%) | 0 (0%) | 1,820 |
+| Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles | 25 | 11.1/25 | 3 (12%) | 10 (40%) | 457 |
 
 ## Latest Hourly Spotlight — Newly Discovered Authority CSR Websites
 
-- **https://www.matecat.com/** (Localization, Translation Management & Global Payroll SaaS) — Extractability `2/25`, **5 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
-- **https://app.mural.co/** (Browser Project Boards, Retrospectives, Research & Design-System Web Apps) — Extractability `0/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
-- **https://app.storyblok.com/** (Browser Project Boards, Retrospectives, Research & Design-System Web Apps) — Extractability `0/25`, **16 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
-- **https://app.zeplin.io/** (Browser Project Boards, Retrospectives, Research & Design-System Web Apps) — Extractability `7/25`, **2 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
-- **https://app.dovetail.com/** (Browser Project Boards, Retrospectives, Research & Design-System Web Apps) — Extractability `4/25`, **4 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
-- **https://app.productboard.com/** (Browser Project Boards, Retrospectives, Research & Design-System Web Apps) — Extractability `4/25`, **2 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://studio.apollographql.com/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `0/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://app.terraform.io/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `2/25`, **2 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://app.snyk.io/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `2/25`, **10 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://console.neon.tech/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `0/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
+- **https://dashboard.render.com/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `4/25`, **8 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
+- **https://app.pulumi.com/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `4/25`, **2 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://cloud.hasura.io/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `7/25`, **2 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
+- **https://app.codecov.io/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `2/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
+- **https://app.doppler.com/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `0/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
+- **https://try.jsonata.org/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `2/25`, **2 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
