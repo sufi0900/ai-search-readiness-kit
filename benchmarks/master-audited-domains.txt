@@ -1,4 +1,4 @@
-# 500 Live-Audited Websites (21 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 550 Live-Audited Websites (23 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -541,3 +541,57 @@ https://www.figma.com/
 https://open.spotify.com/
 https://vimeo.com/
 https://www.dailymotion.com/
+
+# === Recruiting, HR & Remote Job Marketplaces ===
+https://remoteok.com/
+https://wellfound.com/
+https://www.levels.fyi/
+https://himalayas.app/
+https://www.workingnomads.com/jobs
+https://remotive.com/
+https://contra.com/
+https://www.deel.com/
+https://www.rippling.com/
+https://remote.com/
+https://www.oysterhr.com/
+https://lattice.com/
+https://www.bamboohr.com/
+https://www.ashbyhq.com/
+https://www.greenhouse.com/
+https://www.lever.co/
+https://www.workable.com/
+https://www.hibob.com/
+https://www.pinpointhq.com/
+https://www.peoplebox.ai/
+https://factorialhr.com/
+https://breezy.hr/
+https://www.smartrecruiters.com/
+https://www.welcometothejungle.com/en
+https://www.peoplepilot.io/
+
+# === Music, 3D/CAD, Electronics & Maker Web Apps ===
+https://www.tinkercad.com/
+https://strudel.cc/
+https://editor.p5js.org/
+https://app.sketchup.com/
+https://cad.onshape.com/
+https://learningsynths.ableton.com/
+https://playground.babylonjs.com/
+https://threejs.org/editor/
+https://www.falstad.com/circuit/circuitjs.html
+https://stephaneginier.com/sculptgl/
+https://www.sampulator.com/
+https://wokwi.com/
+https://easyeda.com/
+https://circuitsim.com/
+https://everycircuit.com/
+https://oshpark.com/
+https://www.beepbox.co/
+https://soundation.com/
+https://www.soundtrap.com/
+https://onlinesequencer.net/
+https://flat.io/
+https://www.songsterr.com/
+https://www.musicca.com/
+https://learningmusic.ableton.com/
+https://playcanvas.com/
