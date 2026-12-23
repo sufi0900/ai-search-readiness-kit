@@ -1,4 +1,4 @@
-# 1200 Live-Audited Websites (49 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 1250 Live-Audited Websites (51 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -1297,3 +1297,57 @@ https://www.neatro.io/
 https://overflow.io/
 https://marvelapp.com/
 https://app.clickup.com/
+
+# === Customer Success, Product Onboarding & Feature-Flag SaaS ===
+https://www.gainsight.com/
+https://churnzero.com/
+https://www.totango.com/
+https://www.planhat.com/
+https://www.vitally.io/
+https://www.custify.com/
+https://www.clientsuccess.com/
+https://www.appcues.com/
+https://userpilot.com/
+https://www.pendo.io/
+https://www.chameleon.io/
+https://userguiding.com/
+https://www.walkme.com/
+https://whatfix.com/
+https://www.guidecx.com/
+https://www.rocketlane.com/
+https://onramp.ai/
+https://www.everafter.ai/
+https://www.statsig.com/
+https://www.growthbook.io/
+https://configcat.com/
+https://www.getunleash.io/
+https://devcycle.com/
+https://canny.io/
+https://frill.co/
+
+# === Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles ===
+https://studio.apollographql.com/
+https://app.terraform.io/
+https://app.snyk.io/
+https://console.neon.tech/
+https://dashboard.render.com/
+https://app.pulumi.com/
+https://cloud.hasura.io/
+https://app.codecov.io/
+https://app.doppler.com/
+https://try.jsonata.org/
+https://shell.duckdb.org/
+https://play.clickhouse.com/
+https://sqliteviz.com/
+https://sqlime.org/
+https://app.planetscale.com/
+https://beeceptor.com/
+https://mockoon.com/
+https://insomnia.rest/
+https://redocly.com/
+https://stoplight.io/
+https://readme.com/
+https://bump.sh/
+https://www.speakeasy.com/
+https://www.stainless.com/
+https://pondpilot.io/duckdb/online-playground/
