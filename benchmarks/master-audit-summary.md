@@ -1,15 +1,15 @@
-# Master CSR vs. SSR Website Benchmark (1050 Live Websites)
+# Master CSR vs. SSR Website Benchmark (1100 Live Websites)
 
-**Last Updated:** 2026-12-23 | **Verified Live:** 1050/1050 HTTP 200 | **Categories:** 43
+**Last Updated:** 2026-12-23 | **Verified Live:** 1100/1100 HTTP 200 | **Categories:** 45
 
 ## Overall Breakdown
 
-- **Clean HTML-First (`25/25`):** 380 / 1050 (36.2%)
-- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 469 / 1050 (44.7%)
-- **Minimalist HTML (intentional low-word static HTML):** 29 / 1050 (2.8%)
-- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 172 / 1050 (16.4%)
+- **Clean HTML-First (`25/25`):** 403 / 1100 (36.6%)
+- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 488 / 1100 (44.4%)
+- **Minimalist HTML (intentional low-word static HTML):** 30 / 1100 (2.7%)
+- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 179 / 1100 (16.3%)
 
-## Category Breakdown (43 Categories)
+## Category Breakdown (45 Categories)
 
 | Category | Sites | Avg Extractability | Clean (25/25) | Empty CSR Shell | Avg Raw Words |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -56,13 +56,17 @@
 | DeFi Portfolio Trackers, Web3 Dashboards & Interactive Crypto Apps | 25 | 14.4/25 | 4 (16%) | 7 (28%) | 472 |
 | Event Management, Ticketing, Nonprofit & Fundraising SaaS | 25 | 22.2/25 | 13 (52%) | 0 (0%) | 1,482 |
 | Browser Spreadsheets, Data Notebooks, API & Diagramming Web Apps | 25 | 17.8/25 | 9 (36%) | 5 (20%) | 1,089 |
+| Headless Commerce, Retention & Subscription E-Commerce SaaS | 25 | 23.1/25 | 16 (64%) | 0 (0%) | 1,562 |
+| Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps | 25 | 16.0/25 | 7 (28%) | 7 (28%) | 840 |
 
-## Spotlight: Notable & Authority CSR Websites (172 Total CSR Shells)
+## Spotlight: Notable & Authority CSR Websites (179 Total CSR Shells)
 
-### Hourly Run #15 Additions (5 New CSR Shells — 2026-12-23)
+### Hourly Run #16 Additions (7 New CSR Shells — 2026-12-23)
 
-- https://app.quadratichq.com/ (Browser Spreadsheets, Data Notebooks, API & Diagramming Web Apps) — `0/25` extractability, **5 raw words**, `0 H1`, empty JS shell: `true`
-- https://app.smartsheet.com/ (Browser Spreadsheets, Data Notebooks, API & Diagramming Web Apps) — `4/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `true`
-- https://httpie.io/app (Browser Spreadsheets, Data Notebooks, API & Diagramming Web Apps) — `4/25` extractability, **7 raw words**, `0 H1`, empty JS shell: `false`
-- https://marimo.app/ (Browser Spreadsheets, Data Notebooks, API & Diagramming Web Apps) — `4/25` extractability, **23 raw words**, `0 H1`, empty JS shell: `false`
-- https://www.wolframcloud.com/ (Browser Spreadsheets, Data Notebooks, API & Diagramming Web Apps) — `2/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `false`
+- https://hydra.ojack.xyz/ (Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps) — `2/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `false`
+- https://studio.polotno.dev/ (Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps) — `7/25` extractability, **17 raw words**, `0 H1`, empty JS shell: `false`
+- https://design.penpot.app/ (Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps) — `4/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `true`
+- https://editor.gdevelop.io/ (Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps) — `4/25` extractability, **41 raw words**, `0 H1`, empty JS shell: `true`
+- https://app.genially.com/ (Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps) — `7/25` extractability, **50 raw words**, `0 H1`, empty JS shell: `true`
+- https://app.kittl.com/ (Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps) — `4/25` extractability, **7 raw words**, `0 H1`, empty JS shell: `true`
+- https://scratch.mit.edu/ (Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps) — `4/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `true`
