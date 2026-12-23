@@ -1,4 +1,4 @@
-# 1250 Live-Audited Websites (51 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 1300 Live-Audited Websites (53 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -1351,3 +1351,57 @@ https://bump.sh/
 https://www.speakeasy.com/
 https://www.stainless.com/
 https://pondpilot.io/duckdb/online-playground/
+
+# === Data Engineering, ETL/ELT, Lakehouse & BI SaaS ===
+https://www.databricks.com/
+https://www.fivetran.com/
+https://airbyte.com/
+https://www.getdbt.com/
+https://dagster.io/
+https://www.prefect.io/
+https://www.astronomer.io/
+https://www.stitchdata.com/
+https://www.matillion.com/
+https://hevodata.com/
+https://estuary.dev/
+https://meltano.com/
+https://www.rudderstack.com/
+https://www.getcensus.com/
+https://hightouch.com/
+https://www.montecarlodata.com/
+https://www.soda.io/
+https://greatexpectations.io/
+https://atlan.com/
+https://www.alation.com/
+https://www.collibra.com/
+https://www.secoda.co/
+https://cube.dev/
+https://preset.io/
+https://www.sigmacomputing.com/
+
+# === Browser Marketing, Newsletter, Social-Scheduling & Form Web Apps ===
+https://app.bitly.com/
+https://publish.buffer.com/
+https://app.beehiiv.com/
+https://app.kit.com/
+https://app.brevo.com/
+https://app.later.com/
+https://app.crisp.chat/
+https://app.frontapp.com/
+https://app.metricool.com/
+https://app.socialbee.com/
+https://buffer.com/
+https://www.hootsuite.com/
+https://sproutsocial.com/
+https://later.com/
+https://metricool.com/
+https://socialbee.com/
+https://www.feedhive.com/
+https://www.jotform.com/
+https://www.surveymonkey.com/
+https://bitly.com/
+https://www.vidyard.com/
+https://wistia.com/
+https://typefully.com/
+https://app.cal.com/
+https://app.dub.co/
