@@ -1,4 +1,4 @@
-# 450 Live-Audited Websites (19 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 500 Live-Audited Websites (21 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -487,3 +487,57 @@ https://www.windmill.dev/
 https://temporal.io/
 https://trigger.dev/
 https://www.inngest.com/
+
+# === Travel, Transit, Science & Civic Data Portals ===
+https://wanderlog.com/
+https://www.polarsteps.com/
+https://www.tripit.com/
+https://www.lambus.com/
+https://stippl.io/
+https://mindtrip.ai/
+https://www.seat61.com/
+https://www.flightaware.com/
+https://www.vesselfinder.com/
+https://www.timeanddate.com/
+https://everytimezone.com/
+https://citymapper.com/
+https://transitapp.com/
+https://stellarium-web.org/
+https://ptable.com/
+https://periodictable.com/
+https://www.wolframalpha.com/
+https://ourworldindata.org/
+https://www.worldometers.info/
+https://www.gapminder.org/
+https://earthquake.usgs.gov/earthquakes/map/
+https://aqicn.org/
+https://www.airnow.gov/
+https://openaq.org/
+https://cronometer.com/
+
+# === Social, Streaming, Messaging & Code Sandboxes ===
+https://bsky.app/
+https://mastodon.social/
+https://soundcloud.com/
+https://web.telegram.org/
+https://discord.com/app
+https://odysee.com/
+https://www.db-fiddle.com/
+https://app.reclaim.ai/
+https://devdocs.io/
+https://godbolt.org/
+https://star-history.com/
+https://ossinsight.io/
+https://sqliteonline.com/
+https://playcode.io/
+https://onecompiler.com/
+https://codesandbox.io/
+https://kick.com/
+https://www.deezer.com/
+https://imgur.com/
+https://giphy.com/
+https://miro.com/
+https://www.figma.com/
+https://open.spotify.com/
+https://vimeo.com/
+https://www.dailymotion.com/
