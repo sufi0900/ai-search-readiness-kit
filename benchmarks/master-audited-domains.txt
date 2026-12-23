@@ -1,4 +1,4 @@
-# 1050 Live-Audited Websites (43 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 1100 Live-Audited Websites (45 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -1135,3 +1135,57 @@ https://hex.tech/
 https://yaak.app/
 https://apifox.com/
 https://scalar.com/
+
+# === Headless Commerce, Retention & Subscription E-Commerce SaaS ===
+https://www.bigcommerce.com/
+https://woocommerce.com/
+https://medusajs.com/
+https://saleor.io/
+https://vendure.io/
+https://www.swell.is/
+https://www.shopware.com/
+https://commercetools.com/
+https://spryker.com/
+https://vtex.com/
+https://commercelayer.io/
+https://sylius.com/
+https://crystallize.com/
+https://www.gorgias.com/
+https://www.yotpo.com/
+https://getrecharge.com/
+https://skio.com/
+https://www.loopreturns.com/
+https://returngo.ai/
+https://www.northbeam.io/
+https://www.attentive.com/
+https://postscript.io/
+https://www.omnisend.com/
+https://okendo.io/
+https://loyaltylion.com/
+
+# === Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps ===
+https://hydra.ojack.xyz/
+https://studio.polotno.dev/
+https://design.penpot.app/
+https://editor.gdevelop.io/
+https://editor.construct.net/
+https://turbowarp.org/
+https://snap.berkeley.edu/
+https://app.vectary.com/
+https://app.genially.com/
+https://app.kittl.com/
+https://jitter.video/
+https://rotato.app/
+https://www.lottielab.com/
+https://gdevelop.io/
+https://microstudio.dev/
+https://www.vectary.com/
+https://womp.com/
+https://www.kittl.com/
+https://www.visme.co/
+https://genially.com/
+https://www.beautiful.ai/
+https://prezi.com/
+https://scratch.mit.edu/
+https://studio.code.org/
+https://polotno.com/
