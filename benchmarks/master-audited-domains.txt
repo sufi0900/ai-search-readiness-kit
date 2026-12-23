@@ -1,4 +1,4 @@
-# 1150 Live-Audited Websites (47 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 1200 Live-Audited Websites (49 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -1243,3 +1243,57 @@ https://typatone.com/
 https://ultraabox.github.io/
 https://signalmidi.app/
 https://wavacity.com/
+
+# === Localization, Translation Management & Global Payroll SaaS ===
+https://phrase.com/
+https://lokalise.com/
+https://crowdin.com/
+https://www.transifex.com/
+https://www.smartling.com/
+https://www.smartcat.com/
+https://www.weglot.com/
+https://poeditor.com/
+https://tolgee.io/
+https://weblate.org/
+https://localazy.com/
+https://simplelocalize.io/
+https://unbabel.com/
+https://lilt.com/
+https://www.memoq.com/
+https://www.matecat.com/
+https://centus.com/
+https://lingohub.com/
+https://www.xtm.cloud/
+https://www.rws.com/
+https://www.deepl.com/
+https://taia.io/
+https://www.alconost.com/
+https://www.papayaglobal.com/
+https://www.remotepass.com/
+
+# === Browser Project Boards, Retrospectives, Research & Design-System Web Apps ===
+https://app.mural.co/
+https://app.storyblok.com/
+https://app.zeplin.io/
+https://app.dovetail.com/
+https://app.productboard.com/
+https://easyretro.io/
+https://metroretro.io/
+https://planningpokeronline.com/
+https://planning-poker.teamretro.com/
+https://kollabe.com/
+https://www.supernova.io/
+https://tokens.studio/
+https://www.chromatic.com/
+https://storybook.js.org/
+https://zeplin.io/
+https://maze.co/
+https://dovetail.com/
+https://www.productboard.com/
+https://www.parabol.co/
+https://www.teamretro.com/
+https://www.retrium.com/
+https://www.neatro.io/
+https://overflow.io/
+https://marvelapp.com/
+https://app.clickup.com/
