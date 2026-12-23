@@ -1,4 +1,4 @@
-# 850 Live-Audited Websites (35 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 900 Live-Audited Websites (37 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -919,3 +919,57 @@ https://uptrace.dev/
 https://www.hyperdx.io/
 https://betterstack.com/
 https://instatus.com/
+
+# === Automotive, Mobility, ClimateTech & Clean Energy Portals ===
+https://rivian.com/
+https://lucidmotors.com/
+https://www.polestar.com/
+https://www.cargurus.com/
+https://www.truecar.com/
+https://bringatrailer.com/
+https://www.chargepoint.com/
+https://www.electrifyamerica.com/
+https://enphase.com/
+https://www.sunrun.com/
+https://octopus.energy/
+https://www.arcadia.com/
+https://watershed.com/
+https://www.persefoni.com/
+https://www.patch.io/
+https://monta.com/
+https://www.ampeco.com/
+https://driivz.com/
+https://chargelab.co/
+https://www.emabler.com/
+https://www.evconnect.com/
+https://ampup.io/
+https://www.virta.global/
+https://www.zipcar.com/
+https://www.flixbus.com/
+
+# === Browser Media Players, Reading/Archive & Indie Web Apps ===
+https://mangadex.org/
+https://poolsuite.net/
+https://play.pocketcasts.com/
+https://lofi.cafe/
+https://imissmycafe.com/
+https://www.window-swap.com/
+https://app.thestorygraph.com/
+https://app.raindrop.io/
+https://www.listennotes.com/
+https://pocketcasts.com/
+https://overcast.fm/
+https://castro.fm/
+https://www.snipd.com/
+https://fountain.fm/
+https://www.podchaser.com/
+https://openlibrary.org/
+https://standardebooks.org/
+https://www.gutenberg.org/
+https://archiveofourown.org/
+https://www.justwatch.com/
+https://reelgood.com/
+https://musicbrainz.org/
+https://www.setlist.fm/
+https://everynoise.com/
+https://achriom.com/
