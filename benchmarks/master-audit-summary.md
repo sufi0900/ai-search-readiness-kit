@@ -1,15 +1,15 @@
-# Master CSR vs. SSR Website Benchmark (1100 Live Websites)
+# Master CSR vs. SSR Website Benchmark (1150 Live Websites)
 
-**Last Updated:** 2026-12-23 | **Verified Live:** 1100/1100 HTTP 200 | **Categories:** 45
+**Last Updated:** 2026-12-23 | **Verified Live:** 1150/1150 HTTP 200 | **Categories:** 47
 
 ## Overall Breakdown
 
-- **Clean HTML-First (`25/25`):** 403 / 1100 (36.6%)
-- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 488 / 1100 (44.4%)
-- **Minimalist HTML (intentional low-word static HTML):** 30 / 1100 (2.7%)
-- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 179 / 1100 (16.3%)
+- **Clean HTML-First (`25/25`):** 421 / 1150 (36.6%)
+- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 510 / 1150 (44.3%)
+- **Minimalist HTML (intentional low-word static HTML):** 30 / 1150 (2.6%)
+- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 189 / 1150 (16.4%)
 
-## Category Breakdown (45 Categories)
+## Category Breakdown (47 Categories)
 
 | Category | Sites | Avg Extractability | Clean (25/25) | Empty CSR Shell | Avg Raw Words |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -58,15 +58,18 @@
 | Browser Spreadsheets, Data Notebooks, API & Diagramming Web Apps | 25 | 17.8/25 | 9 (36%) | 5 (20%) | 1,089 |
 | Headless Commerce, Retention & Subscription E-Commerce SaaS | 25 | 23.1/25 | 16 (64%) | 0 (0%) | 1,562 |
 | Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps | 25 | 16.0/25 | 7 (28%) | 7 (28%) | 840 |
+| Logistics, Freight, Supply Chain & Fleet Management SaaS | 25 | 22.8/25 | 13 (52%) | 0 (0%) | 1,864 |
+| Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps | 25 | 12.1/25 | 5 (20%) | 10 (40%) | 362 |
 
-## Spotlight: Notable & Authority CSR Websites (179 Total CSR Shells)
+## Latest Hourly Spotlight — Newly Discovered Authority CSR Websites
 
-### Hourly Run #16 Additions (7 New CSR Shells — 2026-12-23)
-
-- https://hydra.ojack.xyz/ (Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps) — `2/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `false`
-- https://studio.polotno.dev/ (Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps) — `7/25` extractability, **17 raw words**, `0 H1`, empty JS shell: `false`
-- https://design.penpot.app/ (Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps) — `4/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `true`
-- https://editor.gdevelop.io/ (Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps) — `4/25` extractability, **41 raw words**, `0 H1`, empty JS shell: `true`
-- https://app.genially.com/ (Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps) — `7/25` extractability, **50 raw words**, `0 H1`, empty JS shell: `true`
-- https://app.kittl.com/ (Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps) — `4/25` extractability, **7 raw words**, `0 H1`, empty JS shell: `true`
-- https://scratch.mit.edu/ (Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps) — `4/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `true`
+- **https://www.udio.com/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `7/25`, **6 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://www.bandlab.com/studio** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `9/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://app.moises.ai/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `4/25`, **8 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
+- **https://earsketch.gatech.edu/earsketch2/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `0/25`, **3 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
+- **https://soundation.com/studio** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `2/25`, **6 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://www.rave.dj/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `4/25`, **3 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
+- **https://boomy.com/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `2/25`, **22 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://creators.aiva.ai/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `0/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://www.chordchord.com/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `7/25`, **22 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://gridsound.com/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `0/25`, **6 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
