@@ -1,15 +1,15 @@
-# Master CSR vs. SSR Website Benchmark (1250 Live Websites)
+# Master CSR vs. SSR Website Benchmark (1300 Live Websites)
 
-**Last Updated:** 2026-12-23 | **Verified Live:** 1250/1250 HTTP 200 | **Categories:** 51
+**Last Updated:** 2026-12-23 | **Verified Live:** 1300/1300 HTTP 200 | **Categories:** 53
 
 ## Overall Breakdown
 
-- **Clean HTML-First (`25/25`):** 464 / 1250 (37.1%)
-- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 548 / 1250 (43.8%)
-- **Minimalist HTML (intentional low-word static HTML):** 33 / 1250 (2.6%)
-- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 205 / 1250 (16.4%)
+- **Clean HTML-First (`25/25`):** 493 / 1300 (37.9%)
+- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 557 / 1300 (42.8%)
+- **Minimalist HTML (intentional low-word static HTML):** 35 / 1300 (2.7%)
+- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 215 / 1300 (16.5%)
 
-## Category Breakdown (51 Categories)
+## Category Breakdown (53 Categories)
 
 | Category | Sites | Avg Extractability | Clean (25/25) | Empty CSR Shell | Avg Raw Words |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -64,16 +64,18 @@
 | Browser Project Boards, Retrospectives, Research & Design-System Web Apps | 25 | 18.4/25 | 12 (48%) | 5 (20%) | 957 |
 | Customer Success, Product Onboarding & Feature-Flag SaaS | 25 | 23.2/25 | 13 (52%) | 0 (0%) | 1,820 |
 | Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles | 25 | 11.1/25 | 3 (12%) | 10 (40%) | 457 |
+| Data Engineering, ETL/ELT, Lakehouse & BI SaaS | 25 | 23.8/25 | 19 (76%) | 0 (0%) | 1,395 |
+| Browser Marketing, Newsletter, Social-Scheduling & Form Web Apps | 25 | 13.4/25 | 10 (40%) | 10 (40%) | 731 |
 
 ## Latest Hourly Spotlight — Newly Discovered Authority CSR Websites
 
-- **https://studio.apollographql.com/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `0/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
-- **https://app.terraform.io/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `2/25`, **2 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
-- **https://app.snyk.io/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `2/25`, **10 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
-- **https://console.neon.tech/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `0/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
-- **https://dashboard.render.com/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `4/25`, **8 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
-- **https://app.pulumi.com/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `4/25`, **2 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
-- **https://cloud.hasura.io/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `7/25`, **2 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
-- **https://app.codecov.io/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `2/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
-- **https://app.doppler.com/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `0/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
-- **https://try.jsonata.org/** (Browser SQL/GraphQL Playgrounds, API Tools & Cloud Dev Consoles) — Extractability `2/25`, **2 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
+- **https://app.bitly.com/** (Browser Marketing, Newsletter, Social-Scheduling & Form Web Apps) — Extractability `0/25`, **0 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
+- **https://publish.buffer.com/** (Browser Marketing, Newsletter, Social-Scheduling & Form Web Apps) — Extractability `0/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://app.beehiiv.com/** (Browser Marketing, Newsletter, Social-Scheduling & Form Web Apps) — Extractability `2/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
+- **https://app.kit.com/** (Browser Marketing, Newsletter, Social-Scheduling & Form Web Apps) — Extractability `8/25`, **3 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://app.brevo.com/** (Browser Marketing, Newsletter, Social-Scheduling & Form Web Apps) — Extractability `4/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://app.later.com/** (Browser Marketing, Newsletter, Social-Scheduling & Form Web Apps) — Extractability `2/25`, **2 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://app.crisp.chat/** (Browser Marketing, Newsletter, Social-Scheduling & Form Web Apps) — Extractability `2/25`, **17 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
+- **https://app.frontapp.com/** (Browser Marketing, Newsletter, Social-Scheduling & Form Web Apps) — Extractability `0/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
+- **https://app.metricool.com/** (Browser Marketing, Newsletter, Social-Scheduling & Form Web Apps) — Extractability `0/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
+- **https://app.socialbee.com/** (Browser Marketing, Newsletter, Social-Scheduling & Form Web Apps) — Extractability `0/25`, **0 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
