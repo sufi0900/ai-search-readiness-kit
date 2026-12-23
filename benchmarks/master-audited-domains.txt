@@ -1,4 +1,4 @@
-# 950 Live-Audited Websites (39 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 1000 Live-Audited Websites (41 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -1027,3 +1027,57 @@ https://www.myshiptracking.com/
 https://www.n2yo.com/
 https://celestrak.org/
 https://what3words.com/
+
+# === Construction, PropTech, InsurTech & Compliance SaaS ===
+https://www.procore.com/
+https://buildertrend.com/
+https://www.fieldwire.com/
+https://redteam.com/
+https://kahua.com/
+https://contractorforeman.com/
+https://www.jobtread.com/
+https://www.knowify.com/
+https://www.acculynx.com/
+https://www.bluebeam.com/
+https://cmicglobal.com/
+https://ineight.com/
+https://matterport.com/
+https://www.appfolio.com/
+https://www.buildium.com/
+https://www.guesty.com/
+https://hospitable.com/
+https://www.turbotenant.com/
+https://www.avail.co/
+https://www.lemonade.com/
+https://www.hippo.com/
+https://www.coalitioninc.com/
+https://www.vanta.com/
+https://secureframe.com/
+https://thoropass.com/
+
+# === DeFi Portfolio Trackers, Web3 Dashboards & Interactive Crypto Apps ===
+https://debank.com/
+https://app.zerion.io/
+https://app.safe.global/
+https://app.1inch.io/
+https://app.balancer.fi/
+https://app.sushi.com/
+https://app.gmx.io/
+https://app.pendle.finance/
+https://app.morpho.org/
+https://app.spark.fi/
+https://app.paraswap.io/
+https://app.defisaver.com/
+https://app.rocketpool.net/
+https://app.ens.domains/
+https://app.aragon.org/
+https://snapshot.org/
+https://www.tally.xyz/
+https://coinstats.app/
+https://coinmarketcap.com/
+https://www.dextools.io/
+https://l2beat.com/
+https://ultrasound.money/
+https://mempool.space/
+https://etherscan.io/
+https://tokenterminal.com/
