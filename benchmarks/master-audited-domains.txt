@@ -1,4 +1,4 @@
-# 650 Live-Audited Websites (27 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 700 Live-Audited Websites (29 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -703,3 +703,57 @@ https://www.befunky.com/
 https://www.fotor.com/
 https://picsart.com/
 https://unsplash.com/
+
+# === Healthcare, Telehealth & Real Estate Portals ===
+https://www.teladochealth.com/
+https://doxy.me/
+https://www.simplepractice.com/
+https://www.goodrx.com/
+https://www.plushcare.com/
+https://ro.co/
+https://www.talkspace.com/
+https://www.betterhelp.com/
+https://www.sondermind.com/
+https://www.amwell.com/
+https://www.dispatchhealth.com/
+https://pabau.com/
+https://practicebetter.io/
+https://jane.app/
+https://openmrs.org/
+https://www.compass.com/
+https://www.redfin.com/
+https://www.remax.com/
+https://www.century21.com/
+https://www.coldwellbanker.com/
+https://www.elliman.com/
+https://www.rightmove.co.uk/
+https://www.onthemarket.com/
+https://www.nobroker.in/
+https://www.opendoor.com/
+
+# === PDF Tools, File Converters & Browser Diagramming Apps ===
+https://dbdiagram.io/d
+https://app.chartdb.io/
+https://app.creately.com/
+https://app.milanote.com/
+https://app.luminpdf.com/
+https://app.pandadoc.com/
+https://app.quicktype.io/
+https://play.vuejs.org/
+https://www.vectorpea.com/
+https://tools.pdf24.org/en/
+https://www.pdf2go.com/
+https://xodo.com/
+https://cloudconvert.com/
+https://www.freeconvert.com/
+https://www.online-convert.com/
+https://convertio.co/
+https://www.zamzar.com/
+https://www.stirlingpdf.com/
+https://www.pdfgear.com/
+https://selectpdf.com/
+https://drawsql.app/
+https://creately.com/
+https://www.smartdraw.com/
+https://www.dochub.com/
+https://pdfcandy.com/
