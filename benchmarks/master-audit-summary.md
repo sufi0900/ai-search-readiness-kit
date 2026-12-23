@@ -1,15 +1,15 @@
-# Master CSR vs. SSR Website Benchmark (900 Live Websites)
+# Master CSR vs. SSR Website Benchmark (950 Live Websites)
 
-**Last Updated:** 2026-12-23 | **Verified Live:** 900/900 HTTP 200 | **Categories:** 37
+**Last Updated:** 2026-12-23 | **Verified Live:** 950/950 HTTP 200 | **Categories:** 39
 
 ## Overall Breakdown
 
-- **Clean HTML-First (`25/25`):** 325 / 900 (36.1%)
-- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 397 / 900 (44.1%)
-- **Minimalist HTML (intentional low-word static HTML):** 25 / 900 (2.8%)
-- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 153 / 900 (17.0%)
+- **Clean HTML-First (`25/25`):** 340 / 950 (35.8%)
+- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 422 / 950 (44.4%)
+- **Minimalist HTML (intentional low-word static HTML):** 28 / 950 (2.9%)
+- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 160 / 950 (16.8%)
 
-## Category Breakdown (37 Categories)
+## Category Breakdown (39 Categories)
 
 | Category | Sites | Avg Extractability | Clean (25/25) | Empty CSR Shell | Avg Raw Words |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -50,14 +50,17 @@
 | Observability, Incident Response & Cloud Dev Dashboards | 25 | 11.8/25 | 8 (32%) | 12 (48%) | 746 |
 | Automotive, Mobility, ClimateTech & Clean Energy Portals | 25 | 24.5/25 | 21 (84%) | 0 (0%) | 1,845 |
 | Browser Media Players, Reading/Archive & Indie Web Apps | 25 | 14.6/25 | 2 (8%) | 6 (24%) | 1,275 |
+| Biotech, Clinical Trials, AgriTech & Industrial IoT SaaS | 25 | 22.8/25 | 14 (56%) | 0 (0%) | 1,871 |
+| Live Flight/Marine/Weather Radars & Interactive Map Web Apps | 25 | 11.7/25 | 1 (4%) | 7 (28%) | 388 |
 
-## Spotlight: Notable & Authority CSR Websites (153 Total CSR Shells)
+## Spotlight: Notable & Authority CSR Websites (160 Total CSR Shells)
 
-### Hourly Run #12 Additions (6 New CSR Shells — 2026-12-23)
+### Hourly Run #13 Additions (7 New CSR Shells — 2026-12-23)
 
-- https://mangadex.org/ (Browser Media Players, Reading/Archive & Indie Web Apps) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://poolsuite.net/ (Browser Media Players, Reading/Archive & Indie Web Apps) — `4/25` extractability, **16 raw words**, `0 H1`, empty JS shell: `true`
-- https://play.pocketcasts.com/ (Browser Media Players, Reading/Archive & Indie Web Apps) — `4/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `true`
-- https://lofi.cafe/ (Browser Media Players, Reading/Archive & Indie Web Apps) — `4/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `true`
-- https://imissmycafe.com/ (Browser Media Players, Reading/Archive & Indie Web Apps) — `2/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `true`
-- https://www.window-swap.com/ (Browser Media Players, Reading/Archive & Indie Web Apps) — `4/25` extractability, **7 raw words**, `0 H1`, empty JS shell: `false`
+- https://map.openchargemap.io/ (Live Flight/Marine/Weather Radars & Interactive Map Web Apps) — `2/25` extractability, **9 raw words**, `0 H1`, empty JS shell: `false`
+- https://abetterrouteplanner.com/ (Live Flight/Marine/Weather Radars & Interactive Map Web Apps) — `2/25` extractability, **14 raw words**, `0 H1`, empty JS shell: `false`
+- https://www.plugshare.com/ (Live Flight/Marine/Weather Radars & Interactive Map Web Apps) — `5/25` extractability, **8 raw words**, `0 H1`, empty JS shell: `false`
+- https://shademap.app/ (Live Flight/Marine/Weather Radars & Interactive Map Web Apps) — `10/25` extractability, **76 raw words**, `1 H1`, empty JS shell: `true`
+- https://openskimap.org/ (Live Flight/Marine/Weather Radars & Interactive Map Web Apps) — `4/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
+- https://opentopomap.org/ (Live Flight/Marine/Weather Radars & Interactive Map Web Apps) — `2/25` extractability, **21 raw words**, `0 H1`, empty JS shell: `false`
+- https://what3words.com/ (Live Flight/Marine/Weather Radars & Interactive Map Web Apps) — `11/25` extractability, **62 raw words**, `1 H1`, empty JS shell: `true`
