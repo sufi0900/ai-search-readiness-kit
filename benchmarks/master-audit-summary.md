@@ -1,15 +1,15 @@
-# Master CSR vs. SSR Website Benchmark (750 Live Websites)
+# Master CSR vs. SSR Website Benchmark (800 Live Websites)
 
-**Last Updated:** 2026-12-23 | **Verified Live:** 750/750 HTTP 200 | **Categories:** 31
+**Last Updated:** 2026-12-23 | **Verified Live:** 800/800 HTTP 200 | **Categories:** 33
 
 ## Overall Breakdown
 
-- **Clean HTML-First (`25/25`):** 265 / 750 (35.3%)
-- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 340 / 750 (45.3%)
-- **Minimalist HTML (intentional low-word static HTML):** 20 / 750 (2.7%)
-- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 125 / 750 (16.7%)
+- **Clean HTML-First (`25/25`):** 283 / 800 (35.4%)
+- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 360 / 800 (45.0%)
+- **Minimalist HTML (intentional low-word static HTML):** 23 / 800 (2.9%)
+- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 134 / 800 (16.8%)
 
-## Category Breakdown (31 Categories)
+## Category Breakdown (33 Categories)
 
 | Category | Sites | Avg Extractability | Clean (25/25) | Empty CSR Shell | Avg Raw Words |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -44,20 +44,19 @@
 | PDF Tools, File Converters & Browser Diagramming Apps | 25 | 15.8/25 | 8 (32%) | 9 (36%) | 722 |
 | Logistics, Supply Chain, LegalTech & Accounting SaaS | 25 | 22.8/25 | 16 (64%) | 1 (4%) | 1,876 |
 | PKM, Time Tracking & Interactive STEM/Calculator Web Apps | 25 | 11.8/25 | 3 (12%) | 11 (44%) | 497 |
+| E-Learning, Podcasting, Community & Creator Platforms | 25 | 22.5/25 | 16 (64%) | 0 (0%) | 1,477 |
+| CSS/SVG Generators, Password Vaults & Browser Dev Tools | 25 | 10.4/25 | 2 (8%) | 9 (36%) | 479 |
 
-## Spotlight: Notable & Authority CSR Websites (125 Total CSR Shells)
+## Spotlight: Notable & Authority CSR Websites (134 Total CSR Shells)
 
-### Hourly Run #9 Additions (12 New CSR Shells — 2026-12-23)
+### Hourly Run #10 Additions (9 New CSR Shells — 2026-12-23)
 
-- https://pulley.com/ (Logistics, Supply Chain, LegalTech & Accounting SaaS) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://app.capacities.io/ (PKM, Time Tracking & Interactive STEM/Calculator Web Apps) — `4/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://app.heptabase.com/ (PKM, Time Tracking & Interactive STEM/Calculator Web Apps) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://track.toggl.com/ (PKM, Time Tracking & Interactive STEM/Calculator Web Apps) — `2/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `true`
-- https://app.clockify.me/ (PKM, Time Tracking & Interactive STEM/Calculator Web Apps) — `2/25` extractability, **6 raw words**, `0 H1`, empty JS shell: `false`
-- https://app.reflect.app/ (PKM, Time Tracking & Interactive STEM/Calculator Web Apps) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://app.tana.inc/ (PKM, Time Tracking & Interactive STEM/Calculator Web Apps) — `4/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `true`
-- https://read.readwise.io/ (PKM, Time Tracking & Interactive STEM/Calculator Web Apps) — `0/25` extractability, **11 raw words**, `0 H1`, empty JS shell: `false`
-- https://app.pitch.com/ (PKM, Time Tracking & Interactive STEM/Calculator Web Apps) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
-- https://demo.actualbudget.org/ (PKM, Time Tracking & Interactive STEM/Calculator Web Apps) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://roamresearch.com/ (PKM, Time Tracking & Interactive STEM/Calculator Web Apps) — `4/25` extractability, **8 raw words**, `0 H1`, empty JS shell: `true`
-- https://habitica.com/ (PKM, Time Tracking & Interactive STEM/Calculator Web Apps) — `4/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `true`
+- https://uigradients.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `2/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `false`
+- https://vault.bitwarden.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `2/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `false`
+- https://app.appsmith.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
+- https://app.tooljet.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
+- https://app.retool.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `0/25` extractability, **13 raw words**, `0 H1`, empty JS shell: `true`
+- https://app.netlify.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `5/25` extractability, **5 raw words**, `1 H1`, empty JS shell: `true`
+- https://app.posthog.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `7/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `true`
+- https://regex-vis.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `2/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `true`
+- https://jsonpath.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `2/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `true`
