@@ -1,4 +1,4 @@
-# 1000 Live-Audited Websites (41 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 1050 Live-Audited Websites (43 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -1081,3 +1081,57 @@ https://ultrasound.money/
 https://mempool.space/
 https://etherscan.io/
 https://tokenterminal.com/
+
+# === Event Management, Ticketing, Nonprofit & Fundraising SaaS ===
+https://lu.ma/
+https://partiful.com/
+https://www.eventbrite.com/
+https://www.bizzabo.com/
+https://www.cvent.com/
+https://whova.com/
+https://www.vfairs.com/
+https://www.airmeet.com/
+https://swoogo.events/
+https://ti.to/
+https://www.tickettailor.com/
+https://hi.events/
+https://pretix.eu/
+https://www.humanitix.com/
+https://www.eventzilla.net/
+https://www.ticketbud.com/
+https://www.accelevents.com/
+https://www.simpletix.com/
+https://www.ticketstripe.com/
+https://www.zeffy.com/
+https://givebutter.com/
+https://donorbox.org/
+https://bloomerang.co/
+https://fundraiseup.com/
+https://opencollective.com/
+
+# === Browser Spreadsheets, Data Notebooks, API & Diagramming Web Apps ===
+https://app.quadratichq.com/
+https://app.typeform.com/
+https://app.smartsheet.com/
+https://httpie.io/app
+https://marimo.app/
+https://cocalc.com/
+https://www.wolframcloud.com/
+https://sequencediagram.org/
+https://swimlanes.io/
+https://www.planttext.com/
+https://jsonhero.io/
+https://www.mermaidchart.com/
+https://rows.com/
+https://baserow.io/
+https://nocodb.com/
+https://www.getgrist.com/
+https://seatable.io/
+https://www.retable.io/
+https://equals.com/
+https://causal.app/
+https://deepnote.com/
+https://hex.tech/
+https://yaak.app/
+https://apifox.com/
+https://scalar.com/
