@@ -1,4 +1,4 @@
-# 900 Live-Audited Websites (37 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 950 Live-Audited Websites (39 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -973,3 +973,57 @@ https://musicbrainz.org/
 https://www.setlist.fm/
 https://everynoise.com/
 https://achriom.com/
+
+# === Biotech, Clinical Trials, AgriTech & Industrial IoT SaaS ===
+https://www.benchling.com/
+https://www.veeva.com/
+https://www.medidata.com/
+https://www.iqvia.com/
+https://clario.com/
+https://www.curebase.ai/
+https://www.castoredc.com/
+https://florencehc.com/
+https://www.clincapture.com/
+https://www.merative.com/
+https://www.clinicalink.com/
+https://www.dotmatics.com/
+https://www.quartzy.com/
+https://www.scispot.com/
+https://www.recursion.com/
+https://insitro.com/
+https://xfarm.ag/
+https://www.farmerp.com/
+https://www.agrierp.com/
+https://www.indigoag.com/
+https://www.samsara.com/
+https://www.augury.com/
+https://www.cognite.com/
+https://www.ptc.com/
+https://tulip.co/
+
+# === Live Flight/Marine/Weather Radars & Interactive Map Web Apps ===
+https://zoom.earth/
+https://www.lightningmaps.org/
+https://satellitemap.space/
+https://map.purpleair.com/
+https://map.openchargemap.io/
+https://abetterrouteplanner.com/
+https://www.plugshare.com/
+https://shademap.app/
+https://www.suncalc.org/
+https://openinframap.org/
+https://www.openrailwaymap.org/
+https://openskimap.org/
+https://opentopomap.org/
+https://brouter.de/brouter-web/
+https://www.peakfinder.com/
+https://caltopo.com/
+https://www.gaiagps.com/
+https://www.onxmaps.com/
+https://lemuriant.com/world-map
+https://www.tryflightdeck.com/
+https://www.rainviewer.com/
+https://www.myshiptracking.com/
+https://www.n2yo.com/
+https://celestrak.org/
+https://what3words.com/
