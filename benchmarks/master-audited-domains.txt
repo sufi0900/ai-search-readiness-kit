@@ -1,4 +1,4 @@
-# 550 Live-Audited Websites (23 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 600 Live-Audited Websites (25 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -595,3 +595,57 @@ https://www.songsterr.com/
 https://www.musicca.com/
 https://learningmusic.ableton.com/
 https://playcanvas.com/
+
+# === B2B CRM, Support & Email Marketing SaaS ===
+https://www.hubspot.com/
+https://www.intercom.com/
+https://www.zendesk.com/
+https://www.helpscout.com/
+https://crisp.chat/en/
+https://front.com/
+https://www.plain.com/
+https://attio.com/
+https://www.folk.app/
+https://www.pipedrive.com/
+https://www.close.com/
+https://www.copper.com/
+https://www.clay.com/
+https://www.apollo.io/
+https://instantly.ai/
+https://www.smartlead.ai/
+https://www.lemlist.com/
+https://www.klaviyo.com/
+https://customer.io/
+https://www.braze.com/
+https://mailchimp.com/
+https://www.mailerlite.com/
+https://www.brevo.com/
+https://www.activecampaign.com/
+https://www.drip.com/
+
+# === Data Viz, GIS Mapping & Language Playgrounds ===
+https://kepler.gl/demo
+https://geojson.io/
+https://app.rawgraphs.io/
+https://vega.github.io/editor/
+https://play.d2lang.com/
+https://bundlejs.com/
+https://npmgraph.js.org/
+https://play.rust-lang.org/
+https://dartpad.dev/
+https://play.kotlinlang.org/
+https://jqplay.org/
+https://app.eraser.io/
+https://plnkr.co/edit/
+https://felt.com/
+https://flourish.studio/
+https://www.datawrapper.de/
+https://www.mapbox.com/
+https://carto.com/
+https://mapline.com/
+https://mapme.com/
+https://kroki.io/
+https://explainshell.com/
+https://chmod-calculator.com/
+https://pkg-size.dev/
+https://go.dev/play/
