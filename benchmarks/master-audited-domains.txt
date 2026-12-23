@@ -1,4 +1,4 @@
-# 700 Live-Audited Websites (29 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 750 Live-Audited Websites (31 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -757,3 +757,57 @@ https://creately.com/
 https://www.smartdraw.com/
 https://www.dochub.com/
 https://pdfcandy.com/
+
+# === Logistics, Supply Chain, LegalTech & Accounting SaaS ===
+https://www.xero.com/
+https://www.waveapps.com/
+https://puzzle.io/
+https://digits.com/
+https://www.bill.com/
+https://www.expensify.com/
+https://pilot.com/
+https://www.chargebee.com/
+https://recurly.com/
+https://www.airwallex.com/
+https://www.adyen.com/
+https://www.mollie.com/
+https://pulley.com/
+https://ironcladapp.com/
+https://www.harvey.ai/
+https://www.spellbook.legal/
+https://www.rocketlawyer.com/
+https://www.docusign.com/
+https://www.flexport.com/
+https://www.shipbob.com/
+https://www.shipstation.com/
+https://www.easypost.com/
+https://www.easyship.com/
+https://www.pirateship.com/
+https://www.freightos.com/
+
+# === PKM, Time Tracking & Interactive STEM/Calculator Web Apps ===
+https://app.capacities.io/
+https://app.heptabase.com/
+https://track.toggl.com/
+https://app.clockify.me/
+https://app.reflect.app/
+https://app.tana.inc/
+https://read.readwise.io/
+https://app.pitch.com/
+https://demo.actualbudget.org/
+https://workflowy.com/
+https://dynalist.io/
+https://roamresearch.com/
+https://habitica.com/
+https://www.omnicalculator.com/
+https://www.calculator.net/
+https://www.symbolab.com/
+https://www.derivative-calculator.net/
+https://www.integral-calculator.com/
+https://matrixcalc.org/
+https://phet.colorado.edu/
+https://www.circuitlab.com/
+https://toggl.com/
+https://clockify.me/
+https://www.getharvest.com/
+https://actualbudget.org/
