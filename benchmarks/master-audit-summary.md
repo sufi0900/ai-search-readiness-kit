@@ -1,15 +1,15 @@
-# Master CSR vs. SSR Website Benchmark (650 Live Websites)
+# Master CSR vs. SSR Website Benchmark (700 Live Websites)
 
-**Last Updated:** 2026-12-23 | **Verified Live:** 650/650 HTTP 200 | **Categories:** 27
+**Last Updated:** 2026-12-23 | **Verified Live:** 700/700 HTTP 200 | **Categories:** 29
 
 ## Overall Breakdown
 
-- **Clean HTML-First (`25/25`):** 228 / 650 (35.1%)
-- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 299 / 650 (46.0%)
-- **Minimalist HTML (intentional low-word static HTML):** 20 / 650 (3.1%)
-- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 103 / 650 (15.8%)
+- **Clean HTML-First (`25/25`):** 246 / 700 (35.1%)
+- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 321 / 700 (45.9%)
+- **Minimalist HTML (intentional low-word static HTML):** 20 / 700 (2.9%)
+- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 113 / 700 (16.1%)
 
-## Category Breakdown (27 Categories)
+## Category Breakdown (29 Categories)
 
 | Category | Sites | Avg Extractability | Clean (25/25) | Empty CSR Shell | Avg Raw Words |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -40,15 +40,20 @@
 | Data Viz, GIS Mapping & Language Playgrounds | 25 | 11.1/25 | 4 (16%) | 11 (44%) | 535 |
 | Cybersecurity, Privacy & Self-Hosted Platforms | 25 | 22.5/25 | 15 (60%) | 0 (0%) | 1,186 |
 | Browser Photo Editors, Whiteboards & Encrypted Web Clients | 25 | 14.9/25 | 3 (12%) | 7 (28%) | 759 |
+| Healthcare, Telehealth & Real Estate Portals | 25 | 21.3/25 | 10 (40%) | 1 (4%) | 1,729 |
+| PDF Tools, File Converters & Browser Diagramming Apps | 25 | 15.8/25 | 8 (32%) | 9 (36%) | 722 |
 
-## Spotlight: Notable & Authority CSR Websites (103 Total CSR Shells)
+## Spotlight: Notable & Authority CSR Websites (113 Total CSR Shells)
 
-### Hourly Run #7 Additions (7 New CSR Shells — 2026-12-23)
+### Hourly Run #8 Additions (10 New CSR Shells — 2026-12-23)
 
-- https://app.element.io/ (Browser Photo Editors, Whiteboards & Encrypted Web Clients) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
-- https://app.cinny.in/ (Browser Photo Editors, Whiteboards & Encrypted Web Clients) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://app.standardnotes.com/ (Browser Photo Editors, Whiteboards & Encrypted Web Clients) — `7/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `false`
-- https://app.tuta.com/ (Browser Photo Editors, Whiteboards & Encrypted Web Clients) — `7/25` extractability, **7 raw words**, `0 H1`, empty JS shell: `false`
-- https://app.plex.tv/ (Browser Photo Editors, Whiteboards & Encrypted Web Clients) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
-- https://phosphoricons.com/ (Browser Photo Editors, Whiteboards & Encrypted Web Clients) — `4/25` extractability, **31 raw words**, `0 H1`, empty JS shell: `true`
-- https://remixicon.com/ (Browser Photo Editors, Whiteboards & Encrypted Web Clients) — `4/25` extractability, **6 raw words**, `0 H1`, empty JS shell: `true`
+- https://www.century21.com/ (Healthcare, Telehealth & Real Estate Portals) — `2/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `true`
+- https://dbdiagram.io/d (PDF Tools, File Converters & Browser Diagramming Apps) — `4/25` extractability, **6 raw words**, `0 H1`, empty JS shell: `true`
+- https://app.chartdb.io/ (PDF Tools, File Converters & Browser Diagramming Apps) — `5/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `false`
+- https://app.creately.com/ (PDF Tools, File Converters & Browser Diagramming Apps) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
+- https://app.milanote.com/ (PDF Tools, File Converters & Browser Diagramming Apps) — `0/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `false`
+- https://app.luminpdf.com/ (PDF Tools, File Converters & Browser Diagramming Apps) — `8/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `false`
+- https://app.pandadoc.com/ (PDF Tools, File Converters & Browser Diagramming Apps) — `7/25` extractability, **11 raw words**, `0 H1`, empty JS shell: `true`
+- https://app.quicktype.io/ (PDF Tools, File Converters & Browser Diagramming Apps) — `2/25` extractability, **7 raw words**, `0 H1`, empty JS shell: `true`
+- https://play.vuejs.org/ (PDF Tools, File Converters & Browser Diagramming Apps) — `2/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `true`
+- https://www.vectorpea.com/ (PDF Tools, File Converters & Browser Diagramming Apps) — `4/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `false`
