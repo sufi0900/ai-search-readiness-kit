@@ -1,15 +1,15 @@
-# Master CSR vs. SSR Website Benchmark (600 Live Websites)
+# Master CSR vs. SSR Website Benchmark (650 Live Websites)
 
-**Last Updated:** 2026-12-23 | **Verified Live:** 600/600 HTTP 200 | **Categories:** 25
+**Last Updated:** 2026-12-23 | **Verified Live:** 650/650 HTTP 200 | **Categories:** 27
 
 ## Overall Breakdown
 
-- **Clean HTML-First (`25/25`):** 210 / 600 (35.0%)
-- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 276 / 600 (46.0%)
-- **Minimalist HTML (intentional low-word static HTML):** 18 / 600 (3.0%)
-- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 96 / 600 (16.0%)
+- **Clean HTML-First (`25/25`):** 228 / 650 (35.1%)
+- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 299 / 650 (46.0%)
+- **Minimalist HTML (intentional low-word static HTML):** 20 / 650 (3.1%)
+- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 103 / 650 (15.8%)
 
-## Category Breakdown (25 Categories)
+## Category Breakdown (27 Categories)
 
 | Category | Sites | Avg Extractability | Clean (25/25) | Empty CSR Shell | Avg Raw Words |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -38,19 +38,17 @@
 | Music, 3D/CAD, Electronics & Maker Web Apps | 25 | 12.0/25 | 5 (20%) | 11 (44%) | 387 |
 | B2B CRM, Support & Email Marketing SaaS | 25 | 23.1/25 | 13 (52%) | 0 (0%) | 2,095 |
 | Data Viz, GIS Mapping & Language Playgrounds | 25 | 11.1/25 | 4 (16%) | 11 (44%) | 535 |
+| Cybersecurity, Privacy & Self-Hosted Platforms | 25 | 22.5/25 | 15 (60%) | 0 (0%) | 1,186 |
+| Browser Photo Editors, Whiteboards & Encrypted Web Clients | 25 | 14.9/25 | 3 (12%) | 7 (28%) | 759 |
 
-## Spotlight: Notable & Authority CSR Websites (96 Total CSR Shells)
+## Spotlight: Notable & Authority CSR Websites (103 Total CSR Shells)
 
-### Hourly Run #6 Additions (11 New CSR Shells — 2026-12-23)
+### Hourly Run #7 Additions (7 New CSR Shells — 2026-12-23)
 
-- https://kepler.gl/demo (Data Viz, GIS Mapping & Language Playgrounds) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
-- https://geojson.io/ (Data Viz, GIS Mapping & Language Playgrounds) — `0/25` extractability, **0 raw words**, `0 H1`, empty JS shell: `true`
-- https://app.rawgraphs.io/ (Data Viz, GIS Mapping & Language Playgrounds) — `4/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `true`
-- https://vega.github.io/editor/ (Data Viz, GIS Mapping & Language Playgrounds) — `2/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `true`
-- https://npmgraph.js.org/ (Data Viz, GIS Mapping & Language Playgrounds) — `2/25` extractability, **9 raw words**, `0 H1`, empty JS shell: `false`
-- https://play.rust-lang.org/ (Data Viz, GIS Mapping & Language Playgrounds) — `8/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `false`
-- https://dartpad.dev/ (Data Viz, GIS Mapping & Language Playgrounds) — `2/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `true`
-- https://play.kotlinlang.org/ (Data Viz, GIS Mapping & Language Playgrounds) — `4/25` extractability, **8 raw words**, `0 H1`, empty JS shell: `false`
-- https://app.eraser.io/ (Data Viz, GIS Mapping & Language Playgrounds) — `0/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `false`
-- https://plnkr.co/edit/ (Data Viz, GIS Mapping & Language Playgrounds) — `0/25` extractability, **9 raw words**, `0 H1`, empty JS shell: `false`
-- https://pkg-size.dev/ (Data Viz, GIS Mapping & Language Playgrounds) — `2/25` extractability, **8 raw words**, `0 H1`, empty JS shell: `true`
+- https://app.element.io/ (Browser Photo Editors, Whiteboards & Encrypted Web Clients) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
+- https://app.cinny.in/ (Browser Photo Editors, Whiteboards & Encrypted Web Clients) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
+- https://app.standardnotes.com/ (Browser Photo Editors, Whiteboards & Encrypted Web Clients) — `7/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `false`
+- https://app.tuta.com/ (Browser Photo Editors, Whiteboards & Encrypted Web Clients) — `7/25` extractability, **7 raw words**, `0 H1`, empty JS shell: `false`
+- https://app.plex.tv/ (Browser Photo Editors, Whiteboards & Encrypted Web Clients) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
+- https://phosphoricons.com/ (Browser Photo Editors, Whiteboards & Encrypted Web Clients) — `4/25` extractability, **31 raw words**, `0 H1`, empty JS shell: `true`
+- https://remixicon.com/ (Browser Photo Editors, Whiteboards & Encrypted Web Clients) — `4/25` extractability, **6 raw words**, `0 H1`, empty JS shell: `true`
