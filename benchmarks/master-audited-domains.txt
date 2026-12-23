@@ -1,4 +1,4 @@
-# 750 Live-Audited Websites (31 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 800 Live-Audited Websites (33 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -811,3 +811,57 @@ https://toggl.com/
 https://clockify.me/
 https://www.getharvest.com/
 https://actualbudget.org/
+
+# === E-Learning, Podcasting, Community & Creator Platforms ===
+https://kajabi.com/
+https://teachable.com/
+https://www.podia.com/
+https://www.mightynetworks.com/
+https://circle.so/
+https://www.skool.com/
+https://www.heartbeat.chat/
+https://www.disco.co/
+https://bettermode.com/
+https://www.learnworlds.com/
+https://maven.com/
+https://www.patreon.com/
+https://memberful.com/
+https://www.memberstack.com/
+https://riverside.fm/
+https://www.buzzsprout.com/
+https://www.captivate.fm/
+https://castos.com/
+https://libsyn.com/
+https://www.podbean.com/
+https://www.acast.com/
+https://www.spreaker.com/
+https://rss.com/
+https://flodesk.com/
+https://dev.to/
+
+# === CSS/SVG Generators, Password Vaults & Browser Dev Tools ===
+https://animista.net/
+https://uigradients.com/
+https://paletton.com/
+https://shots.so/
+https://vault.bitwarden.com/
+https://app.appsmith.com/
+https://app.tooljet.com/
+https://app.retool.com/
+https://app.netlify.com/
+https://app.posthog.com/
+https://regex-vis.com/
+https://getwaves.io/
+https://www.blobmaker.app/
+https://haikei.app/
+https://coolbackgrounds.io/
+https://cubic-bezier.com/
+https://easings.net/
+https://animate.style/
+https://mycolor.space/
+https://ihateregex.io/
+https://jex.im/regulex/
+https://jsonpath.com/
+https://shields.io/
+https://badgen.net/
+https://snappify.com/
