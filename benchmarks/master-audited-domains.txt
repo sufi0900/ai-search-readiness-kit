@@ -1,4 +1,4 @@
-# 800 Live-Audited Websites (33 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 850 Live-Audited Websites (35 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -865,3 +865,57 @@ https://jsonpath.com/
 https://shields.io/
 https://badgen.net/
 https://snappify.com/
+
+# === Hospitality, Restaurant Tech, Food & Fitness Platforms ===
+https://www.olo.com/
+https://www.getbento.com/
+https://www.sevenrooms.com/
+https://resy.com/
+https://www.touchbistro.com/
+https://www.lightspeedhq.com/
+https://www.mindbodyonline.com/
+https://www.onepeloton.com/
+https://www.zwift.com/
+https://ouraring.com/
+https://www.myfitnesspal.com/
+https://www.noom.com/
+https://www.trainerize.com/
+https://www.truecoach.co/
+https://www.strong.app/
+https://www.schoox.com/
+https://www.docebo.com/
+https://www.talentlms.com/
+https://www.allrecipes.com/
+https://www.seriouseats.com/
+https://www.budgetbytes.com/
+https://minimalistbaker.com/
+https://www.kingarthurbaking.com/
+https://smittenkitchen.com/
+https://www.loveandlemons.com/
+
+# === Observability, Incident Response & Cloud Dev Dashboards ===
+https://play.grafana.org/
+https://app.datadoghq.com/
+https://app.launchdarkly.com/
+https://app.logrocket.com/
+https://app.segment.com/
+https://app.circleci.com/
+https://app.checklyhq.com/
+https://app.flagsmith.com/
+https://app.split.io/
+https://app.shortcut.com/
+https://app.pagerduty.com/
+https://app.amplitude.com/
+https://app.sentry.io/
+https://sentry.io/
+https://grafana.com/
+https://www.datadoghq.com/
+https://newrelic.com/
+https://www.dynatrace.com/
+https://www.honeycomb.io/
+https://axiom.co/
+https://signoz.io/
+https://uptrace.dev/
+https://www.hyperdx.io/
+https://betterstack.com/
+https://instatus.com/
