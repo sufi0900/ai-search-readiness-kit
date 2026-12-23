@@ -1,15 +1,15 @@
-# Master CSR vs. SSR Website Benchmark (1150 Live Websites)
+# Master CSR vs. SSR Website Benchmark (1200 Live Websites)
 
-**Last Updated:** 2026-12-23 | **Verified Live:** 1150/1150 HTTP 200 | **Categories:** 47
+**Last Updated:** 2026-12-23 | **Verified Live:** 1200/1200 HTTP 200 | **Categories:** 49
 
 ## Overall Breakdown
 
-- **Clean HTML-First (`25/25`):** 421 / 1150 (36.6%)
-- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 510 / 1150 (44.3%)
-- **Minimalist HTML (intentional low-word static HTML):** 30 / 1150 (2.6%)
-- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 189 / 1150 (16.4%)
+- **Clean HTML-First (`25/25`):** 448 / 1200 (37.3%)
+- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 527 / 1200 (43.9%)
+- **Minimalist HTML (intentional low-word static HTML):** 30 / 1200 (2.5%)
+- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 195 / 1200 (16.3%)
 
-## Category Breakdown (47 Categories)
+## Category Breakdown (49 Categories)
 
 | Category | Sites | Avg Extractability | Clean (25/25) | Empty CSR Shell | Avg Raw Words |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -60,16 +60,14 @@
 | Browser 3D, Motion, Shader, Game Engine & Presentation Web Apps | 25 | 16.0/25 | 7 (28%) | 7 (28%) | 840 |
 | Logistics, Freight, Supply Chain & Fleet Management SaaS | 25 | 22.8/25 | 13 (52%) | 0 (0%) | 1,864 |
 | Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps | 25 | 12.1/25 | 5 (20%) | 10 (40%) | 362 |
+| Localization, Translation Management & Global Payroll SaaS | 25 | 22.8/25 | 15 (60%) | 1 (4%) | 1,726 |
+| Browser Project Boards, Retrospectives, Research & Design-System Web Apps | 25 | 18.4/25 | 12 (48%) | 5 (20%) | 957 |
 
 ## Latest Hourly Spotlight — Newly Discovered Authority CSR Websites
 
-- **https://www.udio.com/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `7/25`, **6 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
-- **https://www.bandlab.com/studio** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `9/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
-- **https://app.moises.ai/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `4/25`, **8 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
-- **https://earsketch.gatech.edu/earsketch2/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `0/25`, **3 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
-- **https://soundation.com/studio** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `2/25`, **6 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
-- **https://www.rave.dj/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `4/25`, **3 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
-- **https://boomy.com/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `2/25`, **22 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
-- **https://creators.aiva.ai/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `0/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
-- **https://www.chordchord.com/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `7/25`, **22 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
-- **https://gridsound.com/** (Browser Audio DAWs, Synth Studios, MIDI & Podcast Web Apps) — Extractability `0/25`, **6 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://www.matecat.com/** (Localization, Translation Management & Global Payroll SaaS) — Extractability `2/25`, **5 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://app.mural.co/** (Browser Project Boards, Retrospectives, Research & Design-System Web Apps) — Extractability `0/25`, **1 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://app.storyblok.com/** (Browser Project Boards, Retrospectives, Research & Design-System Web Apps) — Extractability `0/25`, **16 raw words**, `0 H1`, `looksLikeEmptyJsShell: true`
+- **https://app.zeplin.io/** (Browser Project Boards, Retrospectives, Research & Design-System Web Apps) — Extractability `7/25`, **2 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://app.dovetail.com/** (Browser Project Boards, Retrospectives, Research & Design-System Web Apps) — Extractability `4/25`, **4 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
+- **https://app.productboard.com/** (Browser Project Boards, Retrospectives, Research & Design-System Web Apps) — Extractability `4/25`, **2 raw words**, `0 H1`, `looksLikeEmptyJsShell: false`
