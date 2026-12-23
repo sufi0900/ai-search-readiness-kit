@@ -1,4 +1,4 @@
-# 600 Live-Audited Websites (25 Categories, 100% HTTP 200, Fixed <noscript> CLI)
+# 650 Live-Audited Websites (27 Categories, 100% HTTP 200, Fixed <noscript> CLI)
 
 # === Indie SaaS & Micro-Startups ===
 https://doitwithai.tools/
@@ -649,3 +649,57 @@ https://explainshell.com/
 https://chmod-calculator.com/
 https://pkg-size.dev/
 https://go.dev/play/
+
+# === Cybersecurity, Privacy & Self-Hosted Platforms ===
+https://proton.me/
+https://mullvad.net/en
+https://bitwarden.com/
+https://1password.com/
+https://surfshark.com/
+https://nextcloud.com/
+https://immich.app/
+https://jellyfin.org/
+https://www.home-assistant.io/
+https://pi-hole.net/
+https://adguard.com/en/welcome.html
+https://syncthing.net/
+https://forgejo.org/
+https://codeberg.org/
+https://matomo.org/
+https://keepassxc.org/
+https://tuta.com/
+https://www.fastmail.com/
+https://simplelogin.io/
+https://addy.io/
+https://kagi.com/
+https://brave.com/
+https://vivaldi.com/
+https://zen-browser.app/
+https://netbird.io/
+
+# === Browser Photo Editors, Whiteboards & Encrypted Web Clients ===
+https://app.element.io/
+https://app.cinny.in/
+https://app.standardnotes.com/
+https://app.simplenote.com/
+https://app.tuta.com/
+https://app.plex.tv/
+https://pixlr.com/editor/
+https://pixlr.com/express/
+https://magma.com/
+https://draw.chat/
+https://wbo.ophir.dev/
+https://edit.photo/
+https://phosphoricons.com/
+https://remixicon.com/
+https://feathericons.com/
+https://lucide.dev/
+https://heroicons.com/
+https://tabler.io/icons
+https://coggle.it/
+https://www.mindmup.com/
+https://www.sejda.com/
+https://www.befunky.com/
+https://www.fotor.com/
+https://picsart.com/
+https://unsplash.com/
