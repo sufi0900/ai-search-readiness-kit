@@ -1,15 +1,15 @@
-# Master CSR vs. SSR Website Benchmark (500 Live Websites)
+# Master CSR vs. SSR Website Benchmark (550 Live Websites)
 
-**Last Updated:** 2026-12-23 | **Verified Live:** 500/500 HTTP 200 | **Categories:** 21
+**Last Updated:** 2026-12-23 | **Verified Live:** 550/550 HTTP 200 | **Categories:** 23
 
 ## Overall Breakdown
 
-- **Clean HTML-First (`25/25`):** 175 / 500 (35.0%)
-- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 234 / 500 (46.8%)
-- **Minimalist HTML (intentional low-word static HTML):** 17 / 500 (3.4%)
-- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 74 / 500 (14.8%)
+- **Clean HTML-First (`25/25`):** 193 / 550 (35.1%)
+- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 255 / 550 (46.4%)
+- **Minimalist HTML (intentional low-word static HTML):** 17 / 550 (3.1%)
+- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 85 / 550 (15.5%)
 
-## Category Breakdown (21 Categories)
+## Category Breakdown (23 Categories)
 
 | Category | Sites | Avg Extractability | Clean (25/25) | Empty CSR Shell | Avg Raw Words |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -34,17 +34,21 @@
 | AI Agent Startups, DevOps, Security & Cloud Platforms | 25 | 23.0/25 | 15 (60%) | 0 (0%) | 1,445 |
 | Travel, Transit, Science & Civic Data Portals | 25 | 17.7/25 | 4 (16%) | 0 (0%) | 1,295 |
 | Social, Streaming, Messaging & Code Sandboxes | 25 | 11.8/25 | 2 (8%) | 9 (36%) | 430 |
+| Recruiting, HR & Remote Job Marketplaces | 25 | 22.8/25 | 13 (52%) | 0 (0%) | 1,311 |
+| Music, 3D/CAD, Electronics & Maker Web Apps | 25 | 12.0/25 | 5 (20%) | 11 (44%) | 387 |
 
-## Spotlight: Notable & Authority CSR Websites (74 Total CSR Shells)
+## Spotlight: Notable & Authority CSR Websites (85 Total CSR Shells)
 
-### Hourly Run #4 Additions (9 New CSR Shells — 2026-12-23)
+### Hourly Run #5 Additions (11 New CSR Shells — 2026-12-23)
 
-- https://bsky.app/ (Social, Streaming, Messaging & Code Sandboxes) — `8/25` extractability, **36 raw words**, `1 H1`, empty JS shell: `true`
-- https://mastodon.social/ (Social, Streaming, Messaging & Code Sandboxes) — `4/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://soundcloud.com/ (Social, Streaming, Messaging & Code Sandboxes) — `7/25` extractability, **51 raw words**, `0 H1`, empty JS shell: `true`
-- https://web.telegram.org/ (Social, Streaming, Messaging & Code Sandboxes) — `2/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `false`
-- https://discord.com/app (Social, Streaming, Messaging & Code Sandboxes) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://odysee.com/ (Social, Streaming, Messaging & Code Sandboxes) — `5/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://www.db-fiddle.com/ (Social, Streaming, Messaging & Code Sandboxes) — `4/25` extractability, **5 raw words**, `0 H1`, empty JS shell: `false`
-- https://app.reclaim.ai/ (Social, Streaming, Messaging & Code Sandboxes) — `4/25` extractability, **6 raw words**, `0 H1`, empty JS shell: `false`
-- https://www.dailymotion.com/ (Social, Streaming, Messaging & Code Sandboxes) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
+- https://www.tinkercad.com/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
+- https://strudel.cc/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `4/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `false`
+- https://editor.p5js.org/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `4/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `true`
+- https://app.sketchup.com/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `2/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `false`
+- https://cad.onshape.com/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
+- https://learningsynths.ableton.com/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `4/25` extractability, **21 raw words**, `0 H1`, empty JS shell: `true`
+- https://playground.babylonjs.com/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `4/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `false`
+- https://threejs.org/editor/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `2/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `false`
+- https://www.falstad.com/circuit/circuitjs.html (Music, 3D/CAD, Electronics & Maker Web Apps) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
+- https://stephaneginier.com/sculptgl/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `4/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `false`
+- https://www.sampulator.com/ (Music, 3D/CAD, Electronics & Maker Web Apps) — `0/25` extractability, **5 raw words**, `0 H1`, empty JS shell: `false`
