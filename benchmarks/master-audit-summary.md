@@ -1,15 +1,15 @@
-# Master CSR vs. SSR Website Benchmark (800 Live Websites)
+# Master CSR vs. SSR Website Benchmark (850 Live Websites)
 
-**Last Updated:** 2026-12-23 | **Verified Live:** 800/800 HTTP 200 | **Categories:** 33
+**Last Updated:** 2026-12-23 | **Verified Live:** 850/850 HTTP 200 | **Categories:** 35
 
 ## Overall Breakdown
 
-- **Clean HTML-First (`25/25`):** 283 / 800 (35.4%)
-- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 360 / 800 (45.0%)
-- **Minimalist HTML (intentional low-word static HTML):** 23 / 800 (2.9%)
-- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 134 / 800 (16.8%)
+- **Clean HTML-First (`25/25`):** 302 / 850 (35.5%)
+- **Structural Gap (HTML-First, missing H1/`<main>`/canonical):** 377 / 850 (44.4%)
+- **Minimalist HTML (intentional low-word static HTML):** 24 / 850 (2.8%)
+- **Empty CSR Shell (blank JS shell or <25 raw words with 0 H1):** 147 / 850 (17.3%)
 
-## Category Breakdown (33 Categories)
+## Category Breakdown (35 Categories)
 
 | Category | Sites | Avg Extractability | Clean (25/25) | Empty CSR Shell | Avg Raw Words |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -46,17 +46,23 @@
 | PKM, Time Tracking & Interactive STEM/Calculator Web Apps | 25 | 11.8/25 | 3 (12%) | 11 (44%) | 497 |
 | E-Learning, Podcasting, Community & Creator Platforms | 25 | 22.5/25 | 16 (64%) | 0 (0%) | 1,477 |
 | CSS/SVG Generators, Password Vaults & Browser Dev Tools | 25 | 10.4/25 | 2 (8%) | 9 (36%) | 479 |
+| Hospitality, Restaurant Tech, Food & Fitness Platforms | 25 | 21.3/25 | 11 (44%) | 1 (4%) | 1,253 |
+| Observability, Incident Response & Cloud Dev Dashboards | 25 | 11.8/25 | 8 (32%) | 12 (48%) | 746 |
 
-## Spotlight: Notable & Authority CSR Websites (134 Total CSR Shells)
+## Spotlight: Notable & Authority CSR Websites (147 Total CSR Shells)
 
-### Hourly Run #10 Additions (9 New CSR Shells — 2026-12-23)
+### Hourly Run #11 Additions (13 New CSR Shells — 2026-12-23)
 
-- https://uigradients.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `2/25` extractability, **4 raw words**, `0 H1`, empty JS shell: `false`
-- https://vault.bitwarden.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `2/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `false`
-- https://app.appsmith.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
-- https://app.tooljet.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
-- https://app.retool.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `0/25` extractability, **13 raw words**, `0 H1`, empty JS shell: `true`
-- https://app.netlify.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `5/25` extractability, **5 raw words**, `1 H1`, empty JS shell: `true`
-- https://app.posthog.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `7/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `true`
-- https://regex-vis.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `2/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `true`
-- https://jsonpath.com/ (CSS/SVG Generators, Password Vaults & Browser Dev Tools) — `2/25` extractability, **3 raw words**, `0 H1`, empty JS shell: `true`
+- https://resy.com/ (Hospitality, Restaurant Tech, Food & Fitness Platforms) — `9/25` extractability, **8 raw words**, `0 H1`, empty JS shell: `false`
+- https://app.datadoghq.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `2/25` extractability, **20 raw words**, `0 H1`, empty JS shell: `false`
+- https://app.launchdarkly.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **2 raw words**, `0 H1`, empty JS shell: `false`
+- https://app.logrocket.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
+- https://app.segment.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
+- https://app.circleci.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
+- https://app.checklyhq.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **16 raw words**, `0 H1`, empty JS shell: `true`
+- https://app.flagsmith.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `2/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
+- https://app.split.io/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
+- https://app.shortcut.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `false`
+- https://app.pagerduty.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `4/25` extractability, **23 raw words**, `0 H1`, empty JS shell: `false`
+- https://app.amplitude.com/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **1 raw word**, `0 H1`, empty JS shell: `true`
+- https://app.sentry.io/ (Observability, Incident Response & Cloud Dev Dashboards) — `0/25` extractability, **16 raw words**, `0 H1`, empty JS shell: `false`
